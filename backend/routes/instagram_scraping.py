@@ -7,7 +7,7 @@ from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
 from typing import List, Optional
 import logging
-from scraper_posts_comments import InstagramPostCommentsScraper
+from scripts.instagram.scraper_posts_comments import InstagramPostCommentsScraper
 import json
 from pathlib import Path
 
