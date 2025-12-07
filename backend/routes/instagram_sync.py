@@ -20,6 +20,56 @@ router = APIRouter(prefix="/api/instagram", tags=["Instagram Real Data"])
 
 
 # ============================================================================
+# VALIDATION ENDPOINT
+# ============================================================================
+
+@router.post("/validate-token")
+async def validate_instagram_token(
+    current_user = Depends(get_current_active_user)
+):
+    """
+    Validate Instagram API credentials
+    
+    Returns:
+        Dictionary with validation status
+    """
+    try:
+        from backend.services.instagram_api import InstagramGraphAPI
+        from backend.config import settings
+        
+        api = InstagramGraphAPI(access_token=settings.INSTAGRAM_ACCESS_TOKEN)
+        
+        # Simple validation: test API access with /me endpoint
+        url = f"{api.base_url}/me?access_token={api.access_token}"
+        response = api.session.get(url, timeout=10)
+        
+        if response.status_code == 200:
+            user_data = response.json()
+            return {
+                "status": "success",
+                "token_valid": True,
+                "message": "Token is valid",
+                "user_id": user_data.get("id"),
+                "name": user_data.get("name")
+            }
+        else:
+            return {
+                "status": "success",
+                "token_valid": False,
+                "message": f"Token validation failed: {response.status_code}",
+                "error_detail": response.json() if response.text else "No details"
+            }
+    except Exception as e:
+        logger.error(f"Token validation error: {e}")
+        return {
+            "status": "success",
+            "token_valid": False,
+            "message": f"Token is invalid or expired: {str(e)}",
+            "error": type(e).__name__
+        }
+
+
+# ============================================================================
 # SYNC ENDPOINTS
 # ============================================================================
 

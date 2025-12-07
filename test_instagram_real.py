@@ -8,8 +8,13 @@ import requests
 import json
 import time
 import sys
+import os
 from typing import Optional, Dict, Any
 from datetime import datetime
+from dotenv import load_dotenv
+
+# Load environment variables
+load_dotenv()
 
 # ============================================================================
 # CONFIGURATION
@@ -18,7 +23,7 @@ from datetime import datetime
 API_URL = "http://localhost:8000/api"
 TEST_USERNAME = "test_instagram_sync"
 TEST_EMAIL = "test@sentrix.ai"
-TEST_PASSWORD = "Sentrix@2024!Secure"
+TEST_PASSWORD = "TestPass@2024"  # Must be < 72 chars for bcrypt
 
 # Cores para output
 class Colors:
@@ -151,7 +156,7 @@ def test_login(username: str, password: str) -> Optional[str]:
     
     try:
         payload = {
-            "username": username,
+            "email": TEST_EMAIL,  # Use email instead of username
             "password": password
         }
         
@@ -429,13 +434,22 @@ def main():
     
     # Solicit user input for Instagram credentials
     print_header("🔐 CREDENCIAIS DO INSTAGRAM")
-    print_info("Para testar com dados reais, forneça:")
     
-    instagram_user_id = input(f"{Colors.CYAN}Instagram User ID (seu business account ID): {Colors.ENDC}").strip()
+    # Try to read from .env first
+    instagram_user_id = os.getenv("INSTAGRAM_USER_ID", "").strip()
+    instagram_access_token = os.getenv("INSTAGRAM_ACCESS_TOKEN", "").strip()
     
-    if not instagram_user_id:
-        print_error("Instagram User ID é necessário para prosseguir")
+    if not instagram_user_id or not instagram_access_token:
+        print_error("Credenciais do Instagram não encontradas no .env")
+        print_info("Configure as variáveis no .env:")
+        print_info("  - INSTAGRAM_USER_ID")
+        print_info("  - INSTAGRAM_ACCESS_TOKEN")
         sys.exit(1)
+    
+    print_success(f"✓ Credenciais carregadas do .env")
+    print_info(f"  Instagram User ID: {instagram_user_id}")
+    print_info(f"  Access Token: {instagram_access_token[:50]}...")
+
     
     # Test 2: Register user
     user = test_register_user()

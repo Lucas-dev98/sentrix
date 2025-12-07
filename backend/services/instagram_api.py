@@ -67,7 +67,7 @@ class InstagramGraphAPI:
         self.base_url = getattr(
             settings,
             'INSTAGRAM_API_URL',
-            'https://graph.instagram.com/v18.0'
+            'https://graph.instagram.com/v21.0'
         )
         self.session = requests.Session()
         self.session.headers.update({

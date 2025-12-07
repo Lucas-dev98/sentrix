@@ -13,7 +13,7 @@ from passlib.context import CryptContext
 from pydantic import BaseModel, EmailStr, Field
 
 # Security Configuration
-pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto", bcrypt__rounds=4)
+pwd_context = CryptContext(schemes=["argon2"], deprecated="auto")
 
 class SecuritySettings(BaseModel):
     """JWT and security settings"""

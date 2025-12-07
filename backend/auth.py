@@ -12,7 +12,7 @@ from fastapi.security import HTTPBearer, HTTPAuthCredentials
 from backend.config import settings
 
 # === Password Hashing ===
-pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+pwd_context = CryptContext(schemes=["argon2"], deprecated="auto")
 security = HTTPBearer()
 
 
