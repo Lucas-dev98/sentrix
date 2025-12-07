@@ -3,6 +3,7 @@ import { Header } from '../components/Header';
 import { CampaignCard } from '../components/CampaignCard';
 import { CreatorCard } from '../components/CreatorCard';
 import { PieChart, Pie, Cell, ResponsiveContainer, Legend, Tooltip } from 'recharts';
+import { LoadingSpinner, SkeletonCard, SkeletonTable, SkeletonGrid, ErrorBoundary } from '../components/Loading';
 
 interface Campaign {
   name: string;
@@ -22,6 +23,49 @@ interface Creator {
 }
 
 export const Dashboard: React.FC = () => {
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  // Simula carregamento de dados da API
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 1200);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  if (error) {
+    return (
+      <div>
+        <Header 
+          title="Dashboard"
+          description="Resumo de campanhas e criadores"
+        />
+        <ErrorBoundary error={error} onRetry={() => { setError(null); setLoading(true); }} />
+      </div>
+    );
+  }
+
+  if (loading) {
+    return (
+      <div>
+        <Header 
+          title="Dashboard"
+          description="Resumo de campanhas e criadores"
+        />
+        <div className="grid grid-cols-2 gap-6 mb-8">
+          <SkeletonCard />
+          <SkeletonCard />
+        </div>
+        <SkeletonGrid count={3} columns={3} />
+        <div className="mt-8">
+          <SkeletonTable rows={4} columns={3} />
+        </div>
+      </div>
+    );
+  }
+
   const campaigns: Campaign[] = [
     {
       name: 'Versão de Sorvete',

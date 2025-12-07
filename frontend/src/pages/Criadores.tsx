@@ -1,7 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Header } from '../components/Header';
 import { BarChart, Bar, PieChart, Pie, Cell, ResponsiveContainer, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend } from 'recharts';
 import { ChevronDown, Star } from 'lucide-react';
+import { LoadingSpinner, SkeletonCard, SkeletonTable, ErrorBoundary } from '../components/Loading';
 
 interface Creator {
   id: string;
@@ -21,6 +22,47 @@ interface Creator {
 
 export const Criadores: React.FC = () => {
   const [selectedCreator, setSelectedCreator] = useState<Creator | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  // Simula carregamento de dados da API
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 1500);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  if (error) {
+    return (
+      <div>
+        <Header 
+          title="Criadores"
+          description="Análise detalhada dos criadores"
+        />
+        <ErrorBoundary error={error} onRetry={() => { setError(null); setLoading(true); }} />
+      </div>
+    );
+  }
+
+  if (loading) {
+    return (
+      <div>
+        <Header 
+          title="Criadores"
+          description="Análise detalhada dos criadores"
+        />
+        <div className="grid grid-cols-2 gap-6">
+          <SkeletonTable rows={4} columns={2} />
+          <div className="space-y-4">
+            <SkeletonCard />
+            <SkeletonCard />
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   const creators: Creator[] = [
     {

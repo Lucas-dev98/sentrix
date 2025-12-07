@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Header } from '../components/Header';
 import { ChevronDown, Star, Users } from 'lucide-react';
+import { LoadingSpinner, SkeletonGrid, ErrorBoundary } from '../components/Loading';
 
 interface Recommendation {
   id: string;
@@ -24,6 +25,46 @@ interface Recommendation {
 
 export const Recomendacoes: React.FC = () => {
   const [selectedRecommendation, setSelectedRecommendation] = useState<Recommendation | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  // Simula carregamento de dados da API
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 2000);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  if (error) {
+    return (
+      <div>
+        <Header 
+          title="Recomendações"
+          description="Criadores recomendados para suas campanhas"
+        />
+        <ErrorBoundary error={error} onRetry={() => { setError(null); setLoading(true); }} />
+      </div>
+    );
+  }
+
+  if (loading) {
+    return (
+      <div>
+        <Header 
+          title="Recomendações"
+          description="Criadores recomendados para suas campanhas"
+        />
+        <div className="mb-6 bg-white rounded-lg shadow-md p-6">
+          <div className="space-y-3">
+            {/* Filter skeletons */}
+          </div>
+        </div>
+        <SkeletonGrid count={6} columns={3} />
+      </div>
+    );
+  }
 
   const recommendations: Recommendation[] = [
     {
