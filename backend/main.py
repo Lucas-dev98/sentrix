@@ -19,6 +19,7 @@ from backend.routes.companies import router as companies_router
 from backend.routes.campaigns import router as campaigns_router
 from backend.routes.auth import router as auth_router
 from backend.routes.instagram_sync import router as instagram_sync_router
+from backend.routes.instagram_public import router as instagram_public_router
 from backend.rate_limiter import limiter, setup_rate_limiting
 from backend.monitoring import get_metrics, get_health_status
 
@@ -133,6 +134,7 @@ app.include_router(analysis_router)
 app.include_router(companies_router)
 app.include_router(campaigns_router)
 app.include_router(instagram_sync_router)
+app.include_router(instagram_public_router)
 
 @app.get("/")
 async def root():
