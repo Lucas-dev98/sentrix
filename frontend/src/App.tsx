@@ -8,6 +8,7 @@ import { Criadores } from './pages/Criadores';
 import { Campanhas } from './pages/Campanhas';
 import { Recomendacoes } from './pages/Recomendacoes';
 import { Configuracoes } from './pages/Configuracoes';
+import { ApiTest } from './pages/ApiTest';
 
 function App() {
   const { isAuthenticated, login } = useAuth();
@@ -27,6 +28,7 @@ function App() {
         {activeMenu === 'creators' && <Criadores />}
         {activeMenu === 'recommendations' && <Recomendacoes />}
         {activeMenu === 'settings' && <Configuracoes />}
+        {activeMenu === 'api-test' && <ApiTest />}
       </main>
     </div>
   );
