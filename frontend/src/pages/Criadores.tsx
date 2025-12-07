@@ -53,7 +53,7 @@ export const Criadores: React.FC = () => {
           title="Criadores"
           description="Análise detalhada dos criadores"
         />
-        <div className="grid grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           <SkeletonTable rows={4} columns={2} />
           <div className="space-y-4">
             <SkeletonCard />
@@ -162,7 +162,7 @@ export const Criadores: React.FC = () => {
         description="Veja o sentimento geral por criador e o sentimento dos posts em que ele menciona sua marca."
       />
 
-      <div className="grid grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {/* Left: Creator List */}
         <div className="col-span-1 bg-white rounded-lg shadow-md p-6">
           <h2 className="text-xl font-bold mb-4 text-gray-900">Visão geral de criadores</h2>
@@ -256,7 +256,7 @@ export const Criadores: React.FC = () => {
           </div>
 
           {/* Sentiment Stats */}
-          <div className="grid grid-cols-3 gap-2 mb-6">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-6">
             <div className="bg-green-50 p-3 rounded-lg text-center">
               <p className="text-sm font-semibold text-green-700">82% positivo</p>
               <p className="text-xs text-gray-600">Base: 850k comentários</p>
@@ -272,7 +272,7 @@ export const Criadores: React.FC = () => {
           </div>
 
           {/* Distribution Charts */}
-          <div className="grid grid-cols-2 gap-4 mb-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
             <div>
               <p className="text-xs font-semibold text-gray-700 mb-2">Distribuição geral (todos os posts)</p>
               <ResponsiveContainer width="100%" height={150}>

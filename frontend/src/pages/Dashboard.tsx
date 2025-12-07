@@ -54,7 +54,7 @@ export const Dashboard: React.FC = () => {
           title="Dashboard"
           description="Resumo de campanhas e criadores"
         />
-        <div className="grid grid-cols-2 gap-6 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
           <SkeletonCard />
           <SkeletonCard />
         </div>
@@ -172,7 +172,7 @@ export const Dashboard: React.FC = () => {
         </table>
       </div>
 
-      <div className="grid grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         {/* Creators */}
         <div className="bg-white rounded-lg shadow-md p-6">
           <div className="flex justify-between items-center mb-6">

@@ -192,7 +192,7 @@ engagement: 18.3,
         description="Novos criadores alinhados à marca de sorvetes, com público e temas compatíveis."
       />
 
-      <div className="grid grid-cols-4 gap-6 mb-6">
+      <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 mb-6">
         {/* Filters */}
         <div className="col-span-1 bg-white rounded-lg shadow-md p-6">
           <h3 className="text-lg font-bold mb-4 text-gray-900">Filtros avançados</h3>
@@ -248,7 +248,7 @@ engagement: 18.3,
             </button>
           </div>
 
-          <div className="grid grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {recommendations.map((rec) => (
               <div
                 key={rec.id}
@@ -280,7 +280,7 @@ engagement: 18.3,
                 </div>
 
                 {/* Metrics */}
-                <div className="grid grid-cols-3 gap-2 mb-3 text-xs">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-3 text-xs">
                   <div className="bg-gray-50 p-2 rounded text-center">
                     <p className="font-semibold text-gray-900">{rec.followers.toLocaleString()}</p>
                     <p className="text-gray-600">Seguidores</p>

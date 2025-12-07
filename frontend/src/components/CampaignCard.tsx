@@ -30,18 +30,18 @@ export const CampaignCard: React.FC<CampaignCardProps> = ({
   };
 
   return (
-    <tr className="border-b hover:bg-gray-50 transition">
-      <td className="px-6 py-4 font-semibold text-gray-900">{name}</td>
-      <td className="px-6 py-4 text-gray-600">{segment}</td>
-      <td className="px-6 py-4 text-center">{creators}</td>
-      <td className="px-6 py-4 text-center">{posts}</td>
-      <td className="px-6 py-4 text-center">
-        <span className={`inline-flex items-center px-3 py-1 rounded-full text-sm font-semibold ${getBadgeColor()}`}>
+    <tr className="border-b hover:bg-gray-50 transition text-sm md:text-base">
+      <td className="px-2 md:px-6 py-4 font-semibold text-gray-900">{name}</td>
+      <td className="px-2 md:px-6 py-4 text-gray-600 hidden sm:table-cell">{segment}</td>
+      <td className="px-2 md:px-6 py-4 text-center">{creators}</td>
+      <td className="px-2 md:px-6 py-4 text-center hidden md:table-cell">{posts}</td>
+      <td className="px-2 md:px-6 py-4 text-center">
+        <span className={`inline-flex items-center px-2 md:px-3 py-1 rounded-full text-xs md:text-sm font-semibold ${getBadgeColor()}`}>
           {getSentimentPercentage()}
         </span>
       </td>
-      <td className="px-6 py-4 text-right">
-        <button className="text-purple-600 hover:text-purple-700 font-semibold">Ver detalhes</button>
+      <td className="px-2 md:px-6 py-4 text-right">
+        <button className="text-purple-600 hover:text-purple-700 font-semibold text-xs md:text-base">Detalhes</button>
       </td>
     </tr>
   );

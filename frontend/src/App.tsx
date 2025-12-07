@@ -21,7 +21,7 @@ function App() {
     <div className="flex">
       <Sidebar activeMenu={activeMenu} setActiveMenu={setActiveMenu} />
       
-      <main className="ml-56 w-[calc(100%-14rem)] min-h-screen bg-gray-50 p-8">
+      <main className="md:ml-56 w-full md:w-[calc(100%-14rem)] min-h-screen bg-gray-50 md:p-8 p-4 pt-16 md:pt-8">
         {activeMenu === 'dashboard' && <Dashboard />}
         {activeMenu === 'campaigns' && <Campanhas />}
         {activeMenu === 'creators' && <Criadores />}
