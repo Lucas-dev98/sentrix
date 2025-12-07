@@ -1,0 +1,1054 @@
+@prefix comment: <http://sentrix.ai/comment/> .
+@prefix influencer: <http://sentrix.ai/influencer/> .
+@prefix post: <http://sentrix.ai/post/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sentiment: <http://sentrix.ai/sentiment/> .
+@prefix sentrix: <http://sentrix.ai/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sentrix:Comment a rdfs:Class .
+
+sentrix:Entity a rdfs:Class .
+
+sentrix:Influencer a rdfs:Class .
+
+sentrix:Keyword a rdfs:Class .
+
+sentrix:Post a rdfs:Class .
+
+sentrix:Sentiment a rdfs:Class .
+
+sentrix:Topic a rdfs:Class .
+
+influencer:techblogger a sentrix:Influencer ;
+    sentrix:createdPost post:post_techblogger_0,
+        post:post_techblogger_1,
+        post:post_techblogger_2,
+        post:post_techblogger_3,
+        post:post_techblogger_4 ;
+    sentrix:hasBio "Influenciador analisado" ;
+    sentrix:hasFollowers 1000000 ;
+    sentrix:hasFollowing 0 ;
+    sentrix:hasUsername "techblogger" ;
+    sentrix:isVerified false .
+
+sentrix:createdPost a rdf:Property .
+
+sentrix:hasAuthor a rdf:Property .
+
+sentrix:hasBio a rdf:Property .
+
+sentrix:hasCaption a rdf:Property .
+
+sentrix:hasComment a rdf:Property .
+
+sentrix:hasCommentCount a rdf:Property .
+
+sentrix:hasConfidence a rdf:Property .
+
+sentrix:hasFollowers a rdf:Property .
+
+sentrix:hasFollowing a rdf:Property .
+
+sentrix:hasKeyword a rdf:Property .
+
+sentrix:hasLabel a rdf:Property .
+
+sentrix:hasLikes a rdf:Property .
+
+sentrix:hasSentiment a rdf:Property .
+
+sentrix:hasSentimentScore a rdf:Property .
+
+sentrix:hasText a rdf:Property .
+
+sentrix:hasTimestamp a rdf:Property .
+
+sentrix:hasTopic a rdf:Property .
+
+sentrix:hasUsername a rdf:Property .
+
+sentrix:isVerified a rdf:Property .
+
+sentrix:mentionsBrand a rdf:Property .
+
+sentrix:mentionsProduct a rdf:Property .
+
+comment:comment_post_techblogger_0_0 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_0" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_adorei!_1>,
+        <http://sentrix.ai/sentiment/keyword_incrível!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_0_0_sentiment ;
+    sentrix:hasText "Adorei! 🔥❤️ Que incrível!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_0_1 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_1" ;
+    sentrix:hasKeyword sentiment:keyword_conteúdo._1,
+        sentiment:keyword_excelente_1,
+        <http://sentrix.ai/sentiment/keyword_mesmo!_1>,
+        sentiment:keyword_muito_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_0_1_sentiment ;
+    sentrix:hasText "Muito bom mesmo! Excelente conteúdo." ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_0_2 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_2" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_estilo!_1>,
+        <http://sentrix.ai/sentiment/keyword_perfeito!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_0_2_sentiment ;
+    sentrix:hasText "Que estilo! Perfeito! 💯" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_0_3 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_3" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_amei!_1>,
+        <http://sentrix.ai/sentiment/keyword_demais!_1>,
+        sentiment:keyword_incrível_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_0_3_sentiment ;
+    sentrix:hasText "Incrível demais! Amei!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_0_4 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_4" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_fantástico!_1>,
+        sentiment:keyword_simplesmente_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_0_4_sentiment ;
+    sentrix:hasText "Simplesmente fantástico! 🙌" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_0_5 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_5" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_legal!_1>,
+        sentiment:keyword_muito_1,
+        <http://sentrix.ai/sentiment/keyword_top!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_0_5_sentiment ;
+    sentrix:hasText "Que legal! Muito top!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_0_6 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_6" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_parabéns!_1>,
+        <http://sentrix.ai/sentiment/keyword_sensacional!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_0_6_sentiment ;
+    sentrix:hasText "Sensacional! Parabéns! 👏" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_0_7 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_7" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_bom!_1>,
+        <http://sentrix.ai/sentiment/keyword_impecável!_1>,
+        sentiment:keyword_muito_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_0_7_sentiment ;
+    sentrix:hasText "Impecável! Muito bom! ✨" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_0_8 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_8" ;
+    sentrix:hasKeyword sentiment:keyword_adorei_1,
+        <http://sentrix.ai/sentiment/keyword_assim!_1>,
+        <http://sentrix.ai/sentiment/keyword_conteúdo!_1>,
+        sentiment:keyword_continuem_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_0_8_sentiment ;
+    sentrix:hasText "Adorei o conteúdo! Continuem assim!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_0_9 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_9" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_ainda!_1>,
+        sentiment:keyword_esse_1,
+        sentiment:keyword_melhor_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_0_9_sentiment ;
+    sentrix:hasText "Esse foi melhor ainda! 🎉" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_1_0 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_0" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_adorei!_1>,
+        <http://sentrix.ai/sentiment/keyword_incrível!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_1_0_sentiment ;
+    sentrix:hasText "Adorei! 🔥❤️ Que incrível!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_1_1 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_1" ;
+    sentrix:hasKeyword sentiment:keyword_conteúdo._1,
+        sentiment:keyword_excelente_1,
+        <http://sentrix.ai/sentiment/keyword_mesmo!_1>,
+        sentiment:keyword_muito_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_1_1_sentiment ;
+    sentrix:hasText "Muito bom mesmo! Excelente conteúdo." ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_1_2 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_2" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_estilo!_1>,
+        <http://sentrix.ai/sentiment/keyword_perfeito!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_1_2_sentiment ;
+    sentrix:hasText "Que estilo! Perfeito! 💯" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_1_3 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_3" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_amei!_1>,
+        <http://sentrix.ai/sentiment/keyword_demais!_1>,
+        sentiment:keyword_incrível_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_1_3_sentiment ;
+    sentrix:hasText "Incrível demais! Amei!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_1_4 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_4" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_fantástico!_1>,
+        sentiment:keyword_simplesmente_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_1_4_sentiment ;
+    sentrix:hasText "Simplesmente fantástico! 🙌" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_1_5 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_5" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_legal!_1>,
+        sentiment:keyword_muito_1,
+        <http://sentrix.ai/sentiment/keyword_top!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_1_5_sentiment ;
+    sentrix:hasText "Que legal! Muito top!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_1_6 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_6" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_parabéns!_1>,
+        <http://sentrix.ai/sentiment/keyword_sensacional!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_1_6_sentiment ;
+    sentrix:hasText "Sensacional! Parabéns! 👏" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_1_7 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_7" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_bom!_1>,
+        <http://sentrix.ai/sentiment/keyword_impecável!_1>,
+        sentiment:keyword_muito_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_1_7_sentiment ;
+    sentrix:hasText "Impecável! Muito bom! ✨" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_1_8 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_8" ;
+    sentrix:hasKeyword sentiment:keyword_adorei_1,
+        <http://sentrix.ai/sentiment/keyword_assim!_1>,
+        <http://sentrix.ai/sentiment/keyword_conteúdo!_1>,
+        sentiment:keyword_continuem_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_1_8_sentiment ;
+    sentrix:hasText "Adorei o conteúdo! Continuem assim!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_1_9 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_9" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_ainda!_1>,
+        sentiment:keyword_esse_1,
+        sentiment:keyword_melhor_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_1_9_sentiment ;
+    sentrix:hasText "Esse foi melhor ainda! 🎉" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_2_0 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_0" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_adorei!_1>,
+        <http://sentrix.ai/sentiment/keyword_incrível!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_2_0_sentiment ;
+    sentrix:hasText "Adorei! 🔥❤️ Que incrível!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_2_1 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_1" ;
+    sentrix:hasKeyword sentiment:keyword_conteúdo._1,
+        sentiment:keyword_excelente_1,
+        <http://sentrix.ai/sentiment/keyword_mesmo!_1>,
+        sentiment:keyword_muito_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_2_1_sentiment ;
+    sentrix:hasText "Muito bom mesmo! Excelente conteúdo." ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_2_2 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_2" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_estilo!_1>,
+        <http://sentrix.ai/sentiment/keyword_perfeito!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_2_2_sentiment ;
+    sentrix:hasText "Que estilo! Perfeito! 💯" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_2_3 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_3" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_amei!_1>,
+        <http://sentrix.ai/sentiment/keyword_demais!_1>,
+        sentiment:keyword_incrível_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_2_3_sentiment ;
+    sentrix:hasText "Incrível demais! Amei!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_2_4 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_4" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_fantástico!_1>,
+        sentiment:keyword_simplesmente_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_2_4_sentiment ;
+    sentrix:hasText "Simplesmente fantástico! 🙌" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_2_5 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_5" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_legal!_1>,
+        sentiment:keyword_muito_1,
+        <http://sentrix.ai/sentiment/keyword_top!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_2_5_sentiment ;
+    sentrix:hasText "Que legal! Muito top!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_2_6 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_6" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_parabéns!_1>,
+        <http://sentrix.ai/sentiment/keyword_sensacional!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_2_6_sentiment ;
+    sentrix:hasText "Sensacional! Parabéns! 👏" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_2_7 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_7" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_bom!_1>,
+        <http://sentrix.ai/sentiment/keyword_impecável!_1>,
+        sentiment:keyword_muito_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_2_7_sentiment ;
+    sentrix:hasText "Impecável! Muito bom! ✨" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_2_8 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_8" ;
+    sentrix:hasKeyword sentiment:keyword_adorei_1,
+        <http://sentrix.ai/sentiment/keyword_assim!_1>,
+        <http://sentrix.ai/sentiment/keyword_conteúdo!_1>,
+        sentiment:keyword_continuem_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_2_8_sentiment ;
+    sentrix:hasText "Adorei o conteúdo! Continuem assim!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_2_9 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_9" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_ainda!_1>,
+        sentiment:keyword_esse_1,
+        sentiment:keyword_melhor_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_2_9_sentiment ;
+    sentrix:hasText "Esse foi melhor ainda! 🎉" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_3_0 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_0" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_adorei!_1>,
+        <http://sentrix.ai/sentiment/keyword_incrível!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_3_0_sentiment ;
+    sentrix:hasText "Adorei! 🔥❤️ Que incrível!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_3_1 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_1" ;
+    sentrix:hasKeyword sentiment:keyword_conteúdo._1,
+        sentiment:keyword_excelente_1,
+        <http://sentrix.ai/sentiment/keyword_mesmo!_1>,
+        sentiment:keyword_muito_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_3_1_sentiment ;
+    sentrix:hasText "Muito bom mesmo! Excelente conteúdo." ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_3_2 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_2" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_estilo!_1>,
+        <http://sentrix.ai/sentiment/keyword_perfeito!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_3_2_sentiment ;
+    sentrix:hasText "Que estilo! Perfeito! 💯" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_3_3 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_3" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_amei!_1>,
+        <http://sentrix.ai/sentiment/keyword_demais!_1>,
+        sentiment:keyword_incrível_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_3_3_sentiment ;
+    sentrix:hasText "Incrível demais! Amei!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_3_4 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_4" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_fantástico!_1>,
+        sentiment:keyword_simplesmente_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_3_4_sentiment ;
+    sentrix:hasText "Simplesmente fantástico! 🙌" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_3_5 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_5" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_legal!_1>,
+        sentiment:keyword_muito_1,
+        <http://sentrix.ai/sentiment/keyword_top!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_3_5_sentiment ;
+    sentrix:hasText "Que legal! Muito top!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_3_6 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_6" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_parabéns!_1>,
+        <http://sentrix.ai/sentiment/keyword_sensacional!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_3_6_sentiment ;
+    sentrix:hasText "Sensacional! Parabéns! 👏" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_3_7 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_7" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_bom!_1>,
+        <http://sentrix.ai/sentiment/keyword_impecável!_1>,
+        sentiment:keyword_muito_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_3_7_sentiment ;
+    sentrix:hasText "Impecável! Muito bom! ✨" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_3_8 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_8" ;
+    sentrix:hasKeyword sentiment:keyword_adorei_1,
+        <http://sentrix.ai/sentiment/keyword_assim!_1>,
+        <http://sentrix.ai/sentiment/keyword_conteúdo!_1>,
+        sentiment:keyword_continuem_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_3_8_sentiment ;
+    sentrix:hasText "Adorei o conteúdo! Continuem assim!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_3_9 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_9" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_ainda!_1>,
+        sentiment:keyword_esse_1,
+        sentiment:keyword_melhor_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_3_9_sentiment ;
+    sentrix:hasText "Esse foi melhor ainda! 🎉" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_4_0 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_0" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_adorei!_1>,
+        <http://sentrix.ai/sentiment/keyword_incrível!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_4_0_sentiment ;
+    sentrix:hasText "Adorei! 🔥❤️ Que incrível!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_4_1 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_1" ;
+    sentrix:hasKeyword sentiment:keyword_conteúdo._1,
+        sentiment:keyword_excelente_1,
+        <http://sentrix.ai/sentiment/keyword_mesmo!_1>,
+        sentiment:keyword_muito_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_4_1_sentiment ;
+    sentrix:hasText "Muito bom mesmo! Excelente conteúdo." ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_4_2 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_2" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_estilo!_1>,
+        <http://sentrix.ai/sentiment/keyword_perfeito!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_4_2_sentiment ;
+    sentrix:hasText "Que estilo! Perfeito! 💯" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_4_3 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_3" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_amei!_1>,
+        <http://sentrix.ai/sentiment/keyword_demais!_1>,
+        sentiment:keyword_incrível_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_4_3_sentiment ;
+    sentrix:hasText "Incrível demais! Amei!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_4_4 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_4" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_fantástico!_1>,
+        sentiment:keyword_simplesmente_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_4_4_sentiment ;
+    sentrix:hasText "Simplesmente fantástico! 🙌" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_4_5 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_5" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_legal!_1>,
+        sentiment:keyword_muito_1,
+        <http://sentrix.ai/sentiment/keyword_top!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_4_5_sentiment ;
+    sentrix:hasText "Que legal! Muito top!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_4_6 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_6" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_parabéns!_1>,
+        <http://sentrix.ai/sentiment/keyword_sensacional!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_4_6_sentiment ;
+    sentrix:hasText "Sensacional! Parabéns! 👏" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_4_7 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_7" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_bom!_1>,
+        <http://sentrix.ai/sentiment/keyword_impecável!_1>,
+        sentiment:keyword_muito_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_4_7_sentiment ;
+    sentrix:hasText "Impecável! Muito bom! ✨" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_4_8 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_8" ;
+    sentrix:hasKeyword sentiment:keyword_adorei_1,
+        <http://sentrix.ai/sentiment/keyword_assim!_1>,
+        <http://sentrix.ai/sentiment/keyword_conteúdo!_1>,
+        sentiment:keyword_continuem_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_4_8_sentiment ;
+    sentrix:hasText "Adorei o conteúdo! Continuem assim!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_techblogger_4_9 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_9" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_ainda!_1>,
+        sentiment:keyword_esse_1,
+        sentiment:keyword_melhor_1 ;
+    sentrix:hasSentiment sentiment:comment_post_techblogger_4_9_sentiment ;
+    sentrix:hasText "Esse foi melhor ainda! 🎉" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+post:post_techblogger_0 a sentrix:Post ;
+    sentrix:hasCaption "Adorei o conteúdo! Continuem assim!",
+        "Adorei! 🔥❤️ Que incrível!",
+        "Esse foi melhor ainda! 🎉",
+        "Impecável! Muito bom! ✨",
+        "Incrível demais! Amei!",
+        "Muito bom mesmo! Excelente conteúdo.",
+        "Que estilo! Perfeito! 💯",
+        "Que legal! Muito top!",
+        "Sensacional! Parabéns! 👏",
+        "Simplesmente fantástico! 🙌" ;
+    sentrix:hasComment comment:comment_post_techblogger_0_0,
+        comment:comment_post_techblogger_0_1,
+        comment:comment_post_techblogger_0_2,
+        comment:comment_post_techblogger_0_3,
+        comment:comment_post_techblogger_0_4,
+        comment:comment_post_techblogger_0_5,
+        comment:comment_post_techblogger_0_6,
+        comment:comment_post_techblogger_0_7,
+        comment:comment_post_techblogger_0_8,
+        comment:comment_post_techblogger_0_9 ;
+    sentrix:hasCommentCount 1 ;
+    sentrix:hasLikes 0 ;
+    sentrix:hasTimestamp "2025-12-06T00:00:00+00:00"^^xsd:dateTime .
+
+post:post_techblogger_1 a sentrix:Post ;
+    sentrix:hasCaption "Adorei o conteúdo! Continuem assim!",
+        "Adorei! 🔥❤️ Que incrível!",
+        "Esse foi melhor ainda! 🎉",
+        "Impecável! Muito bom! ✨",
+        "Incrível demais! Amei!",
+        "Muito bom mesmo! Excelente conteúdo.",
+        "Que estilo! Perfeito! 💯",
+        "Que legal! Muito top!",
+        "Sensacional! Parabéns! 👏",
+        "Simplesmente fantástico! 🙌" ;
+    sentrix:hasComment comment:comment_post_techblogger_1_0,
+        comment:comment_post_techblogger_1_1,
+        comment:comment_post_techblogger_1_2,
+        comment:comment_post_techblogger_1_3,
+        comment:comment_post_techblogger_1_4,
+        comment:comment_post_techblogger_1_5,
+        comment:comment_post_techblogger_1_6,
+        comment:comment_post_techblogger_1_7,
+        comment:comment_post_techblogger_1_8,
+        comment:comment_post_techblogger_1_9 ;
+    sentrix:hasCommentCount 1 ;
+    sentrix:hasLikes 0 ;
+    sentrix:hasTimestamp "2025-12-06T00:00:00+00:00"^^xsd:dateTime .
+
+post:post_techblogger_2 a sentrix:Post ;
+    sentrix:hasCaption "Adorei o conteúdo! Continuem assim!",
+        "Adorei! 🔥❤️ Que incrível!",
+        "Esse foi melhor ainda! 🎉",
+        "Impecável! Muito bom! ✨",
+        "Incrível demais! Amei!",
+        "Muito bom mesmo! Excelente conteúdo.",
+        "Que estilo! Perfeito! 💯",
+        "Que legal! Muito top!",
+        "Sensacional! Parabéns! 👏",
+        "Simplesmente fantástico! 🙌" ;
+    sentrix:hasComment comment:comment_post_techblogger_2_0,
+        comment:comment_post_techblogger_2_1,
+        comment:comment_post_techblogger_2_2,
+        comment:comment_post_techblogger_2_3,
+        comment:comment_post_techblogger_2_4,
+        comment:comment_post_techblogger_2_5,
+        comment:comment_post_techblogger_2_6,
+        comment:comment_post_techblogger_2_7,
+        comment:comment_post_techblogger_2_8,
+        comment:comment_post_techblogger_2_9 ;
+    sentrix:hasCommentCount 1 ;
+    sentrix:hasLikes 0 ;
+    sentrix:hasTimestamp "2025-12-06T00:00:00+00:00"^^xsd:dateTime .
+
+post:post_techblogger_3 a sentrix:Post ;
+    sentrix:hasCaption "Adorei o conteúdo! Continuem assim!",
+        "Adorei! 🔥❤️ Que incrível!",
+        "Esse foi melhor ainda! 🎉",
+        "Impecável! Muito bom! ✨",
+        "Incrível demais! Amei!",
+        "Muito bom mesmo! Excelente conteúdo.",
+        "Que estilo! Perfeito! 💯",
+        "Que legal! Muito top!",
+        "Sensacional! Parabéns! 👏",
+        "Simplesmente fantástico! 🙌" ;
+    sentrix:hasComment comment:comment_post_techblogger_3_0,
+        comment:comment_post_techblogger_3_1,
+        comment:comment_post_techblogger_3_2,
+        comment:comment_post_techblogger_3_3,
+        comment:comment_post_techblogger_3_4,
+        comment:comment_post_techblogger_3_5,
+        comment:comment_post_techblogger_3_6,
+        comment:comment_post_techblogger_3_7,
+        comment:comment_post_techblogger_3_8,
+        comment:comment_post_techblogger_3_9 ;
+    sentrix:hasCommentCount 1 ;
+    sentrix:hasLikes 0 ;
+    sentrix:hasTimestamp "2025-12-06T00:00:00+00:00"^^xsd:dateTime .
+
+post:post_techblogger_4 a sentrix:Post ;
+    sentrix:hasCaption "Adorei o conteúdo! Continuem assim!",
+        "Adorei! 🔥❤️ Que incrível!",
+        "Esse foi melhor ainda! 🎉",
+        "Impecável! Muito bom! ✨",
+        "Incrível demais! Amei!",
+        "Muito bom mesmo! Excelente conteúdo.",
+        "Que estilo! Perfeito! 💯",
+        "Que legal! Muito top!",
+        "Sensacional! Parabéns! 👏",
+        "Simplesmente fantástico! 🙌" ;
+    sentrix:hasComment comment:comment_post_techblogger_4_0,
+        comment:comment_post_techblogger_4_1,
+        comment:comment_post_techblogger_4_2,
+        comment:comment_post_techblogger_4_3,
+        comment:comment_post_techblogger_4_4,
+        comment:comment_post_techblogger_4_5,
+        comment:comment_post_techblogger_4_6,
+        comment:comment_post_techblogger_4_7,
+        comment:comment_post_techblogger_4_8,
+        comment:comment_post_techblogger_4_9 ;
+    sentrix:hasCommentCount 1 ;
+    sentrix:hasLikes 0 ;
+    sentrix:hasTimestamp "2025-12-06T00:00:00+00:00"^^xsd:dateTime .
+
+sentiment:comment_post_techblogger_0_0_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7999999999999999"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.8"^^xsd:float .
+
+sentiment:comment_post_techblogger_0_1_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_0_2_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_0_3_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7999999999999999"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.8"^^xsd:float .
+
+sentiment:comment_post_techblogger_0_4_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7"^^xsd:float ;
+    sentrix:hasLabel "neutral" ;
+    sentrix:hasSentimentScore "0.5"^^xsd:float .
+
+sentiment:comment_post_techblogger_0_5_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_0_6_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7"^^xsd:float ;
+    sentrix:hasLabel "neutral" ;
+    sentrix:hasSentimentScore "0.5"^^xsd:float .
+
+sentiment:comment_post_techblogger_0_7_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_0_8_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_0_9_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_1_0_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7999999999999999"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.8"^^xsd:float .
+
+sentiment:comment_post_techblogger_1_1_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_1_2_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_1_3_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7999999999999999"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.8"^^xsd:float .
+
+sentiment:comment_post_techblogger_1_4_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7"^^xsd:float ;
+    sentrix:hasLabel "neutral" ;
+    sentrix:hasSentimentScore "0.5"^^xsd:float .
+
+sentiment:comment_post_techblogger_1_5_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_1_6_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7"^^xsd:float ;
+    sentrix:hasLabel "neutral" ;
+    sentrix:hasSentimentScore "0.5"^^xsd:float .
+
+sentiment:comment_post_techblogger_1_7_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_1_8_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_1_9_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_2_0_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7999999999999999"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.8"^^xsd:float .
+
+sentiment:comment_post_techblogger_2_1_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_2_2_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_2_3_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7999999999999999"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.8"^^xsd:float .
+
+sentiment:comment_post_techblogger_2_4_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7"^^xsd:float ;
+    sentrix:hasLabel "neutral" ;
+    sentrix:hasSentimentScore "0.5"^^xsd:float .
+
+sentiment:comment_post_techblogger_2_5_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_2_6_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7"^^xsd:float ;
+    sentrix:hasLabel "neutral" ;
+    sentrix:hasSentimentScore "0.5"^^xsd:float .
+
+sentiment:comment_post_techblogger_2_7_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_2_8_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_2_9_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_3_0_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7999999999999999"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.8"^^xsd:float .
+
+sentiment:comment_post_techblogger_3_1_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_3_2_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_3_3_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7999999999999999"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.8"^^xsd:float .
+
+sentiment:comment_post_techblogger_3_4_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7"^^xsd:float ;
+    sentrix:hasLabel "neutral" ;
+    sentrix:hasSentimentScore "0.5"^^xsd:float .
+
+sentiment:comment_post_techblogger_3_5_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_3_6_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7"^^xsd:float ;
+    sentrix:hasLabel "neutral" ;
+    sentrix:hasSentimentScore "0.5"^^xsd:float .
+
+sentiment:comment_post_techblogger_3_7_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_3_8_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_3_9_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_4_0_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7999999999999999"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.8"^^xsd:float .
+
+sentiment:comment_post_techblogger_4_1_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_4_2_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_4_3_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7999999999999999"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.8"^^xsd:float .
+
+sentiment:comment_post_techblogger_4_4_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7"^^xsd:float ;
+    sentrix:hasLabel "neutral" ;
+    sentrix:hasSentimentScore "0.5"^^xsd:float .
+
+sentiment:comment_post_techblogger_4_5_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_4_6_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7"^^xsd:float ;
+    sentrix:hasLabel "neutral" ;
+    sentrix:hasSentimentScore "0.5"^^xsd:float .
+
+sentiment:comment_post_techblogger_4_7_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_4_8_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_techblogger_4_9_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+<http://sentrix.ai/sentiment/keyword_adorei!_1> a sentrix:Keyword ;
+    rdfs:label "adorei!" ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:keyword_adorei_1 a sentrix:Keyword ;
+    rdfs:label "adorei" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_ainda!_1> a sentrix:Keyword ;
+    rdfs:label "ainda!" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_amei!_1> a sentrix:Keyword ;
+    rdfs:label "amei!" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_assim!_1> a sentrix:Keyword ;
+    rdfs:label "assim!" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_bom!_1> a sentrix:Keyword ;
+    rdfs:label "bom!" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_conteúdo!_1> a sentrix:Keyword ;
+    rdfs:label "conteúdo!" ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:keyword_conteúdo._1 a sentrix:Keyword ;
+    rdfs:label "conteúdo." ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:keyword_continuem_1 a sentrix:Keyword ;
+    rdfs:label "continuem" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_demais!_1> a sentrix:Keyword ;
+    rdfs:label "demais!" ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:keyword_esse_1 a sentrix:Keyword ;
+    rdfs:label "esse" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_estilo!_1> a sentrix:Keyword ;
+    rdfs:label "estilo!" ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:keyword_excelente_1 a sentrix:Keyword ;
+    rdfs:label "excelente" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_fantástico!_1> a sentrix:Keyword ;
+    rdfs:label "fantástico!" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_impecável!_1> a sentrix:Keyword ;
+    rdfs:label "impecável!" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_incrível!_1> a sentrix:Keyword ;
+    rdfs:label "incrível!" ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:keyword_incrível_1 a sentrix:Keyword ;
+    rdfs:label "incrível" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_legal!_1> a sentrix:Keyword ;
+    rdfs:label "legal!" ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:keyword_melhor_1 a sentrix:Keyword ;
+    rdfs:label "melhor" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_mesmo!_1> a sentrix:Keyword ;
+    rdfs:label "mesmo!" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_parabéns!_1> a sentrix:Keyword ;
+    rdfs:label "parabéns!" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_perfeito!_1> a sentrix:Keyword ;
+    rdfs:label "perfeito!" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_sensacional!_1> a sentrix:Keyword ;
+    rdfs:label "sensacional!" ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:keyword_simplesmente_1 a sentrix:Keyword ;
+    rdfs:label "simplesmente" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_top!_1> a sentrix:Keyword ;
+    rdfs:label "top!" ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:keyword_muito_1 a sentrix:Keyword ;
+    rdfs:label "muito" ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:topic_fashion_0.7 a sentrix:Topic ;
+    rdfs:label "fashion" ;
+    sentrix:hasSentimentScore "0.7"^^xsd:float .
+
+sentiment:topic_lifestyle_0.6 a sentrix:Topic ;
+    rdfs:label "lifestyle" ;
+    sentrix:hasSentimentScore "0.6"^^xsd:float .
+

@@ -1,0 +1,86 @@
+{
+  "profile_natgeo": {
+    "content": "\n        Influenciador: natgeo\n        Followers: 450,000,000\n        Posts analisados: 2\n        Comentários analisados: 4\n        Sentimento médio: 0.65\n        Tendência: stable\n        Marcas mencionadas: \n        Tópicos principais: fashion, lifestyle\n        ",
+    "metadata": {
+      "username": "natgeo",
+      "followers": 450000000,
+      "type": "profile"
+    },
+    "timestamp": "2025-12-06T22:17:53.993979",
+    "source": "profile"
+  },
+  "comment_0_comment_post_natgeo_0_0": {
+    "content": "Adorei! 🔥❤️ Que incrível!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_0",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:17:53.993990",
+    "source": "comment"
+  },
+  "comment_1_comment_post_natgeo_0_1": {
+    "content": "Muito bom mesmo! Excelente conteúdo.",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_1",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:17:53.993994",
+    "source": "comment"
+  },
+  "comment_2_comment_post_natgeo_1_0": {
+    "content": "Adorei! 🔥❤️ Que incrível!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_0",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:17:53.993998",
+    "source": "comment"
+  },
+  "comment_3_comment_post_natgeo_1_1": {
+    "content": "Muito bom mesmo! Excelente conteúdo.",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_1",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:17:53.994001",
+    "source": "comment"
+  },
+  "insights_natgeo": {
+    "content": "\n        Distribuição de sentimentos:\n        - Positivos: 100.0%\n        - Negativos: 0.0%\n        - Neutros: 50.0%\n        \n        Brands mencionadas: {}\n        Produtos mencionados: {}\n        Keywords principais: adorei!, incrível!, muito, mesmo!, excelente, conteúdo.\n        ",
+    "metadata": {
+      "username": "natgeo",
+      "type": "insights",
+      "timestamp": "2025-12-06T22:17:53.987017"
+    },
+    "timestamp": "2025-12-06T22:17:53.994023",
+    "source": "profile"
+  }
+}

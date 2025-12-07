@@ -1,0 +1,75 @@
+version: '3.8'
+
+services:
+  # SENTRIX Backend API
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sentrix-backend
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://sentrix:sentrix_secure_password@postgres:5432/sentrix_db
+      ENVIRONMENT: production
+      API_HOST: 0.0.0.0
+      API_PORT: 8000
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    networks:
+      - sentrix-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # PostgreSQL Database
+  postgres:
+    image: postgres:16-alpine
+    container_name: sentrix-db
+    environment:
+      POSTGRES_USER: sentrix
+      POSTGRES_PASSWORD: sentrix_secure_password
+      POSTGRES_DB: sentrix_db
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8"
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sentrix"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - sentrix-network
+    restart: unless-stopped
+
+  # Redis Cache (Optional - for future caching)
+  redis:
+    image: redis:7-alpine
+    container_name: sentrix-cache
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - sentrix-network
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+
+networks:
+  sentrix-network:
+    driver: bridge

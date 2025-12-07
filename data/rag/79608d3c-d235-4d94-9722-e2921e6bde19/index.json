@@ -1,0 +1,822 @@
+{
+  "profile_techblogger": {
+    "content": "\n        Influenciador: techblogger\n        Followers: 1,000,000\n        Posts analisados: 5\n        Comentários analisados: 50\n        Sentimento médio: 0.64\n        Tendência: stable\n        Marcas mencionadas: \n        Tópicos principais: fashion, lifestyle\n        ",
+    "metadata": {
+      "username": "techblogger",
+      "followers": 1000000,
+      "type": "profile"
+    },
+    "timestamp": "2025-12-06T23:02:15.449669",
+    "source": "profile"
+  },
+  "comment_0_comment_post_techblogger_0_0": {
+    "content": "Adorei! 🔥❤️ Que incrível!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_0",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449682",
+    "source": "comment"
+  },
+  "comment_1_comment_post_techblogger_0_1": {
+    "content": "Muito bom mesmo! Excelente conteúdo.",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_1",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449686",
+    "source": "comment"
+  },
+  "comment_2_comment_post_techblogger_0_2": {
+    "content": "Que estilo! Perfeito! 💯",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_2",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449689",
+    "source": "comment"
+  },
+  "comment_3_comment_post_techblogger_0_3": {
+    "content": "Incrível demais! Amei!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_3",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449691",
+    "source": "comment"
+  },
+  "comment_4_comment_post_techblogger_0_4": {
+    "content": "Simplesmente fantástico! 🙌",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_4",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449694",
+    "source": "comment"
+  },
+  "comment_5_comment_post_techblogger_0_5": {
+    "content": "Que legal! Muito top!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_5",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449696",
+    "source": "comment"
+  },
+  "comment_6_comment_post_techblogger_0_6": {
+    "content": "Sensacional! Parabéns! 👏",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_6",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449697",
+    "source": "comment"
+  },
+  "comment_7_comment_post_techblogger_0_7": {
+    "content": "Impecável! Muito bom! ✨",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_7",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449701",
+    "source": "comment"
+  },
+  "comment_8_comment_post_techblogger_0_8": {
+    "content": "Adorei o conteúdo! Continuem assim!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_8",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449703",
+    "source": "comment"
+  },
+  "comment_9_comment_post_techblogger_0_9": {
+    "content": "Esse foi melhor ainda! 🎉",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_9",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449706",
+    "source": "comment"
+  },
+  "comment_10_comment_post_techblogger_1_0": {
+    "content": "Adorei! 🔥❤️ Que incrível!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_0",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449708",
+    "source": "comment"
+  },
+  "comment_11_comment_post_techblogger_1_1": {
+    "content": "Muito bom mesmo! Excelente conteúdo.",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_1",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449709",
+    "source": "comment"
+  },
+  "comment_12_comment_post_techblogger_1_2": {
+    "content": "Que estilo! Perfeito! 💯",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_2",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449711",
+    "source": "comment"
+  },
+  "comment_13_comment_post_techblogger_1_3": {
+    "content": "Incrível demais! Amei!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_3",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449713",
+    "source": "comment"
+  },
+  "comment_14_comment_post_techblogger_1_4": {
+    "content": "Simplesmente fantástico! 🙌",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_4",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449715",
+    "source": "comment"
+  },
+  "comment_15_comment_post_techblogger_1_5": {
+    "content": "Que legal! Muito top!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_5",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449717",
+    "source": "comment"
+  },
+  "comment_16_comment_post_techblogger_1_6": {
+    "content": "Sensacional! Parabéns! 👏",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_6",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449719",
+    "source": "comment"
+  },
+  "comment_17_comment_post_techblogger_1_7": {
+    "content": "Impecável! Muito bom! ✨",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_7",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449720",
+    "source": "comment"
+  },
+  "comment_18_comment_post_techblogger_1_8": {
+    "content": "Adorei o conteúdo! Continuem assim!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_8",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449722",
+    "source": "comment"
+  },
+  "comment_19_comment_post_techblogger_1_9": {
+    "content": "Esse foi melhor ainda! 🎉",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_9",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449724",
+    "source": "comment"
+  },
+  "comment_20_comment_post_techblogger_2_0": {
+    "content": "Adorei! 🔥❤️ Que incrível!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_0",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449725",
+    "source": "comment"
+  },
+  "comment_21_comment_post_techblogger_2_1": {
+    "content": "Muito bom mesmo! Excelente conteúdo.",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_1",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449727",
+    "source": "comment"
+  },
+  "comment_22_comment_post_techblogger_2_2": {
+    "content": "Que estilo! Perfeito! 💯",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_2",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449729",
+    "source": "comment"
+  },
+  "comment_23_comment_post_techblogger_2_3": {
+    "content": "Incrível demais! Amei!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_3",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449730",
+    "source": "comment"
+  },
+  "comment_24_comment_post_techblogger_2_4": {
+    "content": "Simplesmente fantástico! 🙌",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_4",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449732",
+    "source": "comment"
+  },
+  "comment_25_comment_post_techblogger_2_5": {
+    "content": "Que legal! Muito top!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_5",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449733",
+    "source": "comment"
+  },
+  "comment_26_comment_post_techblogger_2_6": {
+    "content": "Sensacional! Parabéns! 👏",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_6",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449736",
+    "source": "comment"
+  },
+  "comment_27_comment_post_techblogger_2_7": {
+    "content": "Impecável! Muito bom! ✨",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_7",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449772",
+    "source": "comment"
+  },
+  "comment_28_comment_post_techblogger_2_8": {
+    "content": "Adorei o conteúdo! Continuem assim!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_8",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449774",
+    "source": "comment"
+  },
+  "comment_29_comment_post_techblogger_2_9": {
+    "content": "Esse foi melhor ainda! 🎉",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_9",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449775",
+    "source": "comment"
+  },
+  "comment_30_comment_post_techblogger_3_0": {
+    "content": "Adorei! 🔥❤️ Que incrível!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_0",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449778",
+    "source": "comment"
+  },
+  "comment_31_comment_post_techblogger_3_1": {
+    "content": "Muito bom mesmo! Excelente conteúdo.",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_1",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449780",
+    "source": "comment"
+  },
+  "comment_32_comment_post_techblogger_3_2": {
+    "content": "Que estilo! Perfeito! 💯",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_2",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449781",
+    "source": "comment"
+  },
+  "comment_33_comment_post_techblogger_3_3": {
+    "content": "Incrível demais! Amei!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_3",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449783",
+    "source": "comment"
+  },
+  "comment_34_comment_post_techblogger_3_4": {
+    "content": "Simplesmente fantástico! 🙌",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_4",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449784",
+    "source": "comment"
+  },
+  "comment_35_comment_post_techblogger_3_5": {
+    "content": "Que legal! Muito top!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_5",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449786",
+    "source": "comment"
+  },
+  "comment_36_comment_post_techblogger_3_6": {
+    "content": "Sensacional! Parabéns! 👏",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_6",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449788",
+    "source": "comment"
+  },
+  "comment_37_comment_post_techblogger_3_7": {
+    "content": "Impecável! Muito bom! ✨",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_7",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449789",
+    "source": "comment"
+  },
+  "comment_38_comment_post_techblogger_3_8": {
+    "content": "Adorei o conteúdo! Continuem assim!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_8",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449790",
+    "source": "comment"
+  },
+  "comment_39_comment_post_techblogger_3_9": {
+    "content": "Esse foi melhor ainda! 🎉",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_9",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449792",
+    "source": "comment"
+  },
+  "comment_40_comment_post_techblogger_4_0": {
+    "content": "Adorei! 🔥❤️ Que incrível!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_0",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449794",
+    "source": "comment"
+  },
+  "comment_41_comment_post_techblogger_4_1": {
+    "content": "Muito bom mesmo! Excelente conteúdo.",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_1",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449795",
+    "source": "comment"
+  },
+  "comment_42_comment_post_techblogger_4_2": {
+    "content": "Que estilo! Perfeito! 💯",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_2",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449797",
+    "source": "comment"
+  },
+  "comment_43_comment_post_techblogger_4_3": {
+    "content": "Incrível demais! Amei!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_3",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449799",
+    "source": "comment"
+  },
+  "comment_44_comment_post_techblogger_4_4": {
+    "content": "Simplesmente fantástico! 🙌",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_4",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449800",
+    "source": "comment"
+  },
+  "comment_45_comment_post_techblogger_4_5": {
+    "content": "Que legal! Muito top!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_5",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449802",
+    "source": "comment"
+  },
+  "comment_46_comment_post_techblogger_4_6": {
+    "content": "Sensacional! Parabéns! 👏",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_6",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449804",
+    "source": "comment"
+  },
+  "comment_47_comment_post_techblogger_4_7": {
+    "content": "Impecável! Muito bom! ✨",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_7",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449807",
+    "source": "comment"
+  },
+  "comment_48_comment_post_techblogger_4_8": {
+    "content": "Adorei o conteúdo! Continuem assim!",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_8",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449808",
+    "source": "comment"
+  },
+  "comment_49_comment_post_techblogger_4_9": {
+    "content": "Esse foi melhor ainda! 🎉",
+    "metadata": {
+      "username": "techblogger",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_9",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T23:02:15.449811",
+    "source": "comment"
+  },
+  "insights_techblogger": {
+    "content": "\n        Distribuição de sentimentos:\n        - Positivos: 80.0%\n        - Negativos: 0.0%\n        - Neutros: 30.0%\n        \n        Brands mencionadas: {}\n        Produtos mencionados: {}\n        Keywords principais: muito, adorei!, incrível!, mesmo!, excelente, conteúdo., estilo!, perfeito!, incrível, demais!\n        ",
+    "metadata": {
+      "username": "techblogger",
+      "type": "insights",
+      "timestamp": "2025-12-06T23:02:15.424411"
+    },
+    "timestamp": "2025-12-06T23:02:15.449835",
+    "source": "profile"
+  }
+}

@@ -1,0 +1,184 @@
+@prefix comment: <http://sentrix.ai/comment/> .
+@prefix influencer: <http://sentrix.ai/influencer/> .
+@prefix post: <http://sentrix.ai/post/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sentiment: <http://sentrix.ai/sentiment/> .
+@prefix sentrix: <http://sentrix.ai/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sentrix:Comment a rdfs:Class .
+
+sentrix:Entity a rdfs:Class .
+
+sentrix:Influencer a rdfs:Class .
+
+sentrix:Keyword a rdfs:Class .
+
+sentrix:Post a rdfs:Class .
+
+sentrix:Sentiment a rdfs:Class .
+
+sentrix:Topic a rdfs:Class .
+
+influencer:natgeo a sentrix:Influencer ;
+    sentrix:createdPost post:post_natgeo_0,
+        post:post_natgeo_1 ;
+    sentrix:hasBio "Influenciador analisado" ;
+    sentrix:hasFollowers 450000000 ;
+    sentrix:hasFollowing 0 ;
+    sentrix:hasUsername "natgeo" ;
+    sentrix:isVerified false .
+
+sentrix:createdPost a rdf:Property .
+
+sentrix:hasAuthor a rdf:Property .
+
+sentrix:hasBio a rdf:Property .
+
+sentrix:hasCaption a rdf:Property .
+
+sentrix:hasComment a rdf:Property .
+
+sentrix:hasCommentCount a rdf:Property .
+
+sentrix:hasConfidence a rdf:Property .
+
+sentrix:hasFollowers a rdf:Property .
+
+sentrix:hasFollowing a rdf:Property .
+
+sentrix:hasKeyword a rdf:Property .
+
+sentrix:hasLabel a rdf:Property .
+
+sentrix:hasLikes a rdf:Property .
+
+sentrix:hasSentiment a rdf:Property .
+
+sentrix:hasSentimentScore a rdf:Property .
+
+sentrix:hasText a rdf:Property .
+
+sentrix:hasTimestamp a rdf:Property .
+
+sentrix:hasTopic a rdf:Property .
+
+sentrix:hasUsername a rdf:Property .
+
+sentrix:isVerified a rdf:Property .
+
+sentrix:mentionsBrand a rdf:Property .
+
+sentrix:mentionsProduct a rdf:Property .
+
+comment:comment_post_natgeo_0_0 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_0" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_adorei!_1>,
+        <http://sentrix.ai/sentiment/keyword_incrível!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_natgeo_0_0_sentiment ;
+    sentrix:hasText "Adorei! 🔥❤️ Que incrível!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_natgeo_0_1 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_1" ;
+    sentrix:hasKeyword sentiment:keyword_conteúdo._1,
+        sentiment:keyword_excelente_1,
+        <http://sentrix.ai/sentiment/keyword_mesmo!_1>,
+        sentiment:keyword_muito_1 ;
+    sentrix:hasSentiment sentiment:comment_post_natgeo_0_1_sentiment ;
+    sentrix:hasText "Muito bom mesmo! Excelente conteúdo." ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_natgeo_1_0 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_0" ;
+    sentrix:hasKeyword <http://sentrix.ai/sentiment/keyword_adorei!_1>,
+        <http://sentrix.ai/sentiment/keyword_incrível!_1> ;
+    sentrix:hasSentiment sentiment:comment_post_natgeo_1_0_sentiment ;
+    sentrix:hasText "Adorei! 🔥❤️ Que incrível!" ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+comment:comment_post_natgeo_1_1 a sentrix:Comment ;
+    sentrix:hasAuthor "uid_1" ;
+    sentrix:hasKeyword sentiment:keyword_conteúdo._1,
+        sentiment:keyword_excelente_1,
+        <http://sentrix.ai/sentiment/keyword_mesmo!_1>,
+        sentiment:keyword_muito_1 ;
+    sentrix:hasSentiment sentiment:comment_post_natgeo_1_1_sentiment ;
+    sentrix:hasText "Muito bom mesmo! Excelente conteúdo." ;
+    sentrix:hasTopic sentiment:topic_fashion_0.7,
+        sentiment:topic_lifestyle_0.6 .
+
+post:post_natgeo_0 a sentrix:Post ;
+    sentrix:hasCaption "Adorei! 🔥❤️ Que incrível!",
+        "Muito bom mesmo! Excelente conteúdo." ;
+    sentrix:hasComment comment:comment_post_natgeo_0_0,
+        comment:comment_post_natgeo_0_1 ;
+    sentrix:hasCommentCount 1 ;
+    sentrix:hasLikes 0 ;
+    sentrix:hasTimestamp "2025-12-06T00:00:00+00:00"^^xsd:dateTime .
+
+post:post_natgeo_1 a sentrix:Post ;
+    sentrix:hasCaption "Adorei! 🔥❤️ Que incrível!",
+        "Muito bom mesmo! Excelente conteúdo." ;
+    sentrix:hasComment comment:comment_post_natgeo_1_0,
+        comment:comment_post_natgeo_1_1 ;
+    sentrix:hasCommentCount 1 ;
+    sentrix:hasLikes 0 ;
+    sentrix:hasTimestamp "2025-12-06T00:00:00+00:00"^^xsd:dateTime .
+
+sentiment:comment_post_natgeo_0_0_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7999999999999999"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.8"^^xsd:float .
+
+sentiment:comment_post_natgeo_0_1_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+sentiment:comment_post_natgeo_1_0_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.7999999999999999"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.8"^^xsd:float .
+
+sentiment:comment_post_natgeo_1_1_sentiment a sentrix:Sentiment ;
+    sentrix:hasConfidence "0.75"^^xsd:float ;
+    sentrix:hasLabel "positive" ;
+    sentrix:hasSentimentScore "0.65"^^xsd:float .
+
+<http://sentrix.ai/sentiment/keyword_adorei!_1> a sentrix:Keyword ;
+    rdfs:label "adorei!" ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:keyword_conteúdo._1 a sentrix:Keyword ;
+    rdfs:label "conteúdo." ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:keyword_excelente_1 a sentrix:Keyword ;
+    rdfs:label "excelente" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_incrível!_1> a sentrix:Keyword ;
+    rdfs:label "incrível!" ;
+    sentrix:hasCommentCount 1 .
+
+<http://sentrix.ai/sentiment/keyword_mesmo!_1> a sentrix:Keyword ;
+    rdfs:label "mesmo!" ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:keyword_muito_1 a sentrix:Keyword ;
+    rdfs:label "muito" ;
+    sentrix:hasCommentCount 1 .
+
+sentiment:topic_fashion_0.7 a sentrix:Topic ;
+    rdfs:label "fashion" ;
+    sentrix:hasSentimentScore "0.7"^^xsd:float .
+
+sentiment:topic_lifestyle_0.6 a sentrix:Topic ;
+    rdfs:label "lifestyle" ;
+    sentrix:hasSentimentScore "0.6"^^xsd:float .
+

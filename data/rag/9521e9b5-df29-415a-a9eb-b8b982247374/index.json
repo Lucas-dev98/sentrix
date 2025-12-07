@@ -1,0 +1,822 @@
+{
+  "profile_natgeo": {
+    "content": "\n        Influenciador: natgeo\n        Followers: 450,000,000\n        Posts analisados: 5\n        Comentários analisados: 50\n        Sentimento médio: 0.64\n        Tendência: stable\n        Marcas mencionadas: \n        Tópicos principais: fashion, lifestyle\n        ",
+    "metadata": {
+      "username": "natgeo",
+      "followers": 450000000,
+      "type": "profile"
+    },
+    "timestamp": "2025-12-06T22:33:19.659021",
+    "source": "profile"
+  },
+  "comment_0_comment_post_natgeo_0_0": {
+    "content": "Adorei! 🔥❤️ Que incrível!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_0",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659039",
+    "source": "comment"
+  },
+  "comment_1_comment_post_natgeo_0_1": {
+    "content": "Muito bom mesmo! Excelente conteúdo.",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_1",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659045",
+    "source": "comment"
+  },
+  "comment_2_comment_post_natgeo_0_2": {
+    "content": "Que estilo! Perfeito! 💯",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_2",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659048",
+    "source": "comment"
+  },
+  "comment_3_comment_post_natgeo_0_3": {
+    "content": "Incrível demais! Amei!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_3",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659050",
+    "source": "comment"
+  },
+  "comment_4_comment_post_natgeo_0_4": {
+    "content": "Simplesmente fantástico! 🙌",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_4",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659053",
+    "source": "comment"
+  },
+  "comment_5_comment_post_natgeo_0_5": {
+    "content": "Que legal! Muito top!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_5",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659056",
+    "source": "comment"
+  },
+  "comment_6_comment_post_natgeo_0_6": {
+    "content": "Sensacional! Parabéns! 👏",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_6",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659058",
+    "source": "comment"
+  },
+  "comment_7_comment_post_natgeo_0_7": {
+    "content": "Impecável! Muito bom! ✨",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_7",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659060",
+    "source": "comment"
+  },
+  "comment_8_comment_post_natgeo_0_8": {
+    "content": "Adorei o conteúdo! Continuem assim!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_8",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659064",
+    "source": "comment"
+  },
+  "comment_9_comment_post_natgeo_0_9": {
+    "content": "Esse foi melhor ainda! 🎉",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_9",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659066",
+    "source": "comment"
+  },
+  "comment_10_comment_post_natgeo_1_0": {
+    "content": "Adorei! 🔥❤️ Que incrível!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_0",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659069",
+    "source": "comment"
+  },
+  "comment_11_comment_post_natgeo_1_1": {
+    "content": "Muito bom mesmo! Excelente conteúdo.",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_1",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659071",
+    "source": "comment"
+  },
+  "comment_12_comment_post_natgeo_1_2": {
+    "content": "Que estilo! Perfeito! 💯",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_2",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659073",
+    "source": "comment"
+  },
+  "comment_13_comment_post_natgeo_1_3": {
+    "content": "Incrível demais! Amei!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_3",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659075",
+    "source": "comment"
+  },
+  "comment_14_comment_post_natgeo_1_4": {
+    "content": "Simplesmente fantástico! 🙌",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_4",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659077",
+    "source": "comment"
+  },
+  "comment_15_comment_post_natgeo_1_5": {
+    "content": "Que legal! Muito top!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_5",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659080",
+    "source": "comment"
+  },
+  "comment_16_comment_post_natgeo_1_6": {
+    "content": "Sensacional! Parabéns! 👏",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_6",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659082",
+    "source": "comment"
+  },
+  "comment_17_comment_post_natgeo_1_7": {
+    "content": "Impecável! Muito bom! ✨",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_7",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659084",
+    "source": "comment"
+  },
+  "comment_18_comment_post_natgeo_1_8": {
+    "content": "Adorei o conteúdo! Continuem assim!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_8",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659086",
+    "source": "comment"
+  },
+  "comment_19_comment_post_natgeo_1_9": {
+    "content": "Esse foi melhor ainda! 🎉",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_9",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659087",
+    "source": "comment"
+  },
+  "comment_20_comment_post_natgeo_2_0": {
+    "content": "Adorei! 🔥❤️ Que incrível!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_0",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659089",
+    "source": "comment"
+  },
+  "comment_21_comment_post_natgeo_2_1": {
+    "content": "Muito bom mesmo! Excelente conteúdo.",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_1",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659091",
+    "source": "comment"
+  },
+  "comment_22_comment_post_natgeo_2_2": {
+    "content": "Que estilo! Perfeito! 💯",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_2",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659094",
+    "source": "comment"
+  },
+  "comment_23_comment_post_natgeo_2_3": {
+    "content": "Incrível demais! Amei!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_3",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659095",
+    "source": "comment"
+  },
+  "comment_24_comment_post_natgeo_2_4": {
+    "content": "Simplesmente fantástico! 🙌",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_4",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659097",
+    "source": "comment"
+  },
+  "comment_25_comment_post_natgeo_2_5": {
+    "content": "Que legal! Muito top!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_5",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659099",
+    "source": "comment"
+  },
+  "comment_26_comment_post_natgeo_2_6": {
+    "content": "Sensacional! Parabéns! 👏",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_6",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659101",
+    "source": "comment"
+  },
+  "comment_27_comment_post_natgeo_2_7": {
+    "content": "Impecável! Muito bom! ✨",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_7",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659102",
+    "source": "comment"
+  },
+  "comment_28_comment_post_natgeo_2_8": {
+    "content": "Adorei o conteúdo! Continuem assim!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_8",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659104",
+    "source": "comment"
+  },
+  "comment_29_comment_post_natgeo_2_9": {
+    "content": "Esse foi melhor ainda! 🎉",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_9",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659106",
+    "source": "comment"
+  },
+  "comment_30_comment_post_natgeo_3_0": {
+    "content": "Adorei! 🔥❤️ Que incrível!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_0",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659108",
+    "source": "comment"
+  },
+  "comment_31_comment_post_natgeo_3_1": {
+    "content": "Muito bom mesmo! Excelente conteúdo.",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_1",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659110",
+    "source": "comment"
+  },
+  "comment_32_comment_post_natgeo_3_2": {
+    "content": "Que estilo! Perfeito! 💯",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_2",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659112",
+    "source": "comment"
+  },
+  "comment_33_comment_post_natgeo_3_3": {
+    "content": "Incrível demais! Amei!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_3",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659114",
+    "source": "comment"
+  },
+  "comment_34_comment_post_natgeo_3_4": {
+    "content": "Simplesmente fantástico! 🙌",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_4",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659115",
+    "source": "comment"
+  },
+  "comment_35_comment_post_natgeo_3_5": {
+    "content": "Que legal! Muito top!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_5",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659117",
+    "source": "comment"
+  },
+  "comment_36_comment_post_natgeo_3_6": {
+    "content": "Sensacional! Parabéns! 👏",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_6",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659119",
+    "source": "comment"
+  },
+  "comment_37_comment_post_natgeo_3_7": {
+    "content": "Impecável! Muito bom! ✨",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_7",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659121",
+    "source": "comment"
+  },
+  "comment_38_comment_post_natgeo_3_8": {
+    "content": "Adorei o conteúdo! Continuem assim!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_8",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659122",
+    "source": "comment"
+  },
+  "comment_39_comment_post_natgeo_3_9": {
+    "content": "Esse foi melhor ainda! 🎉",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_9",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659125",
+    "source": "comment"
+  },
+  "comment_40_comment_post_natgeo_4_0": {
+    "content": "Adorei! 🔥❤️ Que incrível!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_0",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659127",
+    "source": "comment"
+  },
+  "comment_41_comment_post_natgeo_4_1": {
+    "content": "Muito bom mesmo! Excelente conteúdo.",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_1",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659129",
+    "source": "comment"
+  },
+  "comment_42_comment_post_natgeo_4_2": {
+    "content": "Que estilo! Perfeito! 💯",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_2",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659131",
+    "source": "comment"
+  },
+  "comment_43_comment_post_natgeo_4_3": {
+    "content": "Incrível demais! Amei!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.8,
+      "author": "uid_3",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659133",
+    "source": "comment"
+  },
+  "comment_44_comment_post_natgeo_4_4": {
+    "content": "Simplesmente fantástico! 🙌",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_4",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659134",
+    "source": "comment"
+  },
+  "comment_45_comment_post_natgeo_4_5": {
+    "content": "Que legal! Muito top!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_5",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659136",
+    "source": "comment"
+  },
+  "comment_46_comment_post_natgeo_4_6": {
+    "content": "Sensacional! Parabéns! 👏",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "neutral",
+      "score": 0.5,
+      "author": "uid_6",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659137",
+    "source": "comment"
+  },
+  "comment_47_comment_post_natgeo_4_7": {
+    "content": "Impecável! Muito bom! ✨",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_7",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659140",
+    "source": "comment"
+  },
+  "comment_48_comment_post_natgeo_4_8": {
+    "content": "Adorei o conteúdo! Continuem assim!",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_8",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659143",
+    "source": "comment"
+  },
+  "comment_49_comment_post_natgeo_4_9": {
+    "content": "Esse foi melhor ainda! 🎉",
+    "metadata": {
+      "username": "natgeo",
+      "sentiment": "positive",
+      "score": 0.65,
+      "author": "uid_9",
+      "entities": [],
+      "topics": [
+        "fashion",
+        "lifestyle"
+      ]
+    },
+    "timestamp": "2025-12-06T22:33:19.659145",
+    "source": "comment"
+  },
+  "insights_natgeo": {
+    "content": "\n        Distribuição de sentimentos:\n        - Positivos: 80.0%\n        - Negativos: 0.0%\n        - Neutros: 30.0%\n        \n        Brands mencionadas: {}\n        Produtos mencionados: {}\n        Keywords principais: muito, adorei!, incrível!, mesmo!, excelente, conteúdo., estilo!, perfeito!, incrível, demais!\n        ",
+    "metadata": {
+      "username": "natgeo",
+      "type": "insights",
+      "timestamp": "2025-12-06T22:33:19.632438"
+    },
+    "timestamp": "2025-12-06T22:33:19.659170",
+    "source": "profile"
+  }
+}
