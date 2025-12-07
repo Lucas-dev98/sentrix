@@ -1,0 +1,25 @@
+{
+  "username": "uvvoficial",
+  "analysis_date": "2025-12-07T01:22:42.954111",
+  "status": "ready_for_business_api",
+  "recommendation": {
+    "title": "Próximos Passos para Análise Completa",
+    "steps": [
+      "1. Configure uma conta Business no Meta Developer Console",
+      "2. Conecte seu account Instagram à sua Business Page",
+      "3. Gere um token de acesso com permissões adequadas",
+      "4. Use o sistema SENTRIX para análise em tempo real",
+      "5. Acesse: https://developers.facebook.com/docs/instagram-api"
+    ]
+  },
+  "available_metrics": [
+    "📊 Engagement Rate (Likes + Comments / Followers)",
+    "📈 Follower Growth",
+    "🎯 Audience Demographics",
+    "💬 Sentiment Analysis",
+    "🏆 Content Performance",
+    "⏰ Optimal Posting Times",
+    "🔤 Hashtag Analysis",
+    "📱 Content Type Performance"
+  ]
+}
