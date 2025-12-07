@@ -17,6 +17,9 @@ from backend.database.models import Base
 from backend.routes.analysis import router as analysis_router
 from backend.routes.companies import router as companies_router
 from backend.routes.campaigns import router as campaigns_router
+from backend.routes.auth import router as auth_router
+from backend.rate_limiter import limiter, setup_rate_limiting
+from backend.monitoring import get_metrics, get_health_status
 
 # === Logging Configuration ===
 logging.basicConfig(
@@ -34,6 +37,9 @@ app = FastAPI(
     redoc_url="/redoc",
     openapi_url="/openapi.json"
 )
+
+# === Setup Rate Limiting ===
+setup_rate_limiting(app)
 
 # === CORS Middleware ===
 app.add_middleware(
@@ -121,6 +127,7 @@ async def shutdown():
 # === Route Registration ===
 
 # Include routers
+app.include_router(auth_router)
 app.include_router(analysis_router)
 app.include_router(companies_router)
 app.include_router(campaigns_router)
@@ -137,18 +144,18 @@ async def root():
     }
 
 
-@app.get("/api/v1/health")
+@app.get("/api/health")
 async def health():
-    """Health check"""
+    """Health check endpoint"""
+    return get_health_status()
+
+
+@app.get("/api/metrics")
+async def metrics():
+    """Prometheus metrics endpoint"""
     return {
-        "status": "healthy",
-        "service": "SENTRIX Backend",
-        "timestamp": datetime.utcnow().isoformat()
+        "metrics": get_metrics()
     }
-
-
-# Include routers
-app.include_router(analysis_router, prefix="/api/v1")
 
 
 # === OpenAPI Customization ===

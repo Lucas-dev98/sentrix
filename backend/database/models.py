@@ -317,3 +317,83 @@ class RecommendationFeedback(Base):
     
     def __repr__(self):
         return f"<Feedback {self.match_id}>"
+
+
+# ============================================================================
+# USER AUTHENTICATION MODELS (FASE 1)
+# ============================================================================
+
+class User(Base):
+    """User Account Storage"""
+    __tablename__ = "users"
+    
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    username = Column(String(50), unique=True, nullable=False, index=True)
+    email = Column(String(255), unique=True, nullable=False, index=True)
+    hashed_password = Column(String(255), nullable=False)
+    
+    # User Profile
+    full_name = Column(String(255), nullable=True)
+    is_active = Column(Boolean, default=True)
+    is_verified = Column(Boolean, default=False)
+    
+    # Metadata
+    created_at = Column(DateTime, default=datetime.utcnow)
+    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
+    last_login = Column(DateTime, nullable=True)
+    
+    # Relationships
+    api_keys = relationship("APIKey", back_populates="user", cascade="all, delete-orphan")
+    audit_logs = relationship("AuditLog", back_populates="user", cascade="all, delete-orphan")
+    
+    def __repr__(self):
+        return f"<User {self.username}>"
+
+
+class APIKey(Base):
+    """API Keys for user authentication"""
+    __tablename__ = "api_keys"
+    
+    id = Column(String, primary_key=True, default=lambda: str(uuid.uuid4()))
+    user_id = Column(Integer, ForeignKey("users.id"), nullable=False, index=True)
+    
+    key = Column(String(255), unique=True, nullable=False, index=True)
+    name = Column(String(255), nullable=False)
+    is_active = Column(Boolean, default=True)
+    
+    # Metadata
+    created_at = Column(DateTime, default=datetime.utcnow)
+    last_used_at = Column(DateTime, nullable=True)
+    expires_at = Column(DateTime, nullable=True)
+    
+    # Relationships
+    user = relationship("User", back_populates="api_keys")
+    
+    def __repr__(self):
+        return f"<APIKey {self.name}>"
+
+
+class AuditLog(Base):
+    """Audit trail for security events"""
+    __tablename__ = "audit_logs"
+    
+    id = Column(String, primary_key=True, default=lambda: str(uuid.uuid4()))
+    user_id = Column(Integer, ForeignKey("users.id"), nullable=True, index=True)
+    
+    action = Column(String(100), nullable=False)  # login, logout, api_call, etc
+    resource = Column(String(255), nullable=True)  # what was accessed
+    details = Column(JSON, nullable=True)  # additional details
+    
+    ip_address = Column(String(45), nullable=True)  # supports IPv6
+    user_agent = Column(String(500), nullable=True)
+    
+    status = Column(String(20), default="success")  # success, failed
+    
+    # Metadata
+    created_at = Column(DateTime, default=datetime.utcnow, index=True)
+    
+    # Relationships
+    user = relationship("User", back_populates="audit_logs")
+    
+    def __repr__(self):
+        return f"<AuditLog {self.action}>"

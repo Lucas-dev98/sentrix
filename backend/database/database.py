@@ -33,6 +33,15 @@ def get_db_session():
         session.close()
 
 
+def get_db():
+    """Dependency injection for database session (alias)"""
+    session = SessionLocal()
+    try:
+        yield session
+    finally:
+        session.close()
+
+
 @contextmanager
 def get_session() -> Session:
     """Context manager for database session"""
