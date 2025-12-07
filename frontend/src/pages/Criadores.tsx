@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Header } from '../components/Header';
-import { BarChart, Bar, PieChart, Pie, Cell, ResponsiveContainer, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend } from 'recharts';
-import { ChevronDown, Star } from 'lucide-react';
-import { LoadingSpinner, SkeletonCard, SkeletonTable, ErrorBoundary } from '../components/Loading';
+import { PieChart, Pie, Cell, ResponsiveContainer, XAxis, YAxis, CartesianGrid, Tooltip, LineChart, Legend, Line } from 'recharts';
+import { SkeletonCard, SkeletonTable, ErrorBoundary } from '../components/Loading';
 
 interface Creator {
   id: string;
@@ -286,7 +285,7 @@ export const Criadores: React.FC = () => {
                     paddingAngle={2}
                     dataKey="value"
                   >
-                    {sentimentDistribution.map((entry, index) => (
+                    {sentimentDistribution.map((_entry, index) => (
                       <Cell key={`cell-${index}`} fill={colors[index]} />
                     ))}
                   </Pie>

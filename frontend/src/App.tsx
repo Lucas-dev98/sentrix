@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import './index.css';
-import { useAuth } from './context/AuthContext';
+import { useAuth } from './hooks/useAuth';
 import { Sidebar } from './components/Sidebar';
 import Login from './pages/Login';
 import { Dashboard } from './pages/Dashboard';
@@ -10,6 +10,12 @@ import { Recomendacoes } from './pages/Recomendacoes';
 import { Configuracoes } from './pages/Configuracoes';
 import { ApiTest } from './pages/ApiTest';
 import { AICreatorAnalysis } from './pages/AICreatorAnalysis';
+import { Empresas } from './pages/Empresas';
+import { Monitoramento } from './pages/Monitoramento';
+import { Descoberta } from './pages/Descoberta';
+import { Analises } from './pages/Analises';
+import { Influenciadores } from './pages/Influenciadores';
+import { Estatisticas } from './pages/Estatisticas';
 
 function App() {
   const { isAuthenticated, login } = useAuth();
@@ -29,6 +35,12 @@ function App() {
         {activeMenu === 'creators' && <Criadores />}
         {activeMenu === 'recommendations' && <Recomendacoes />}
         {activeMenu === 'ai-analysis' && <AICreatorAnalysis />}
+        {activeMenu === 'companies' && <Empresas />}
+        {activeMenu === 'monitoring' && <Monitoramento />}
+        {activeMenu === 'discovery' && <Descoberta />}
+        {activeMenu === 'analyses' && <Analises />}
+        {activeMenu === 'influencers' && <Influenciadores />}
+        {activeMenu === 'statistics' && <Estatisticas />}
         {activeMenu === 'settings' && <Configuracoes />}
         {activeMenu === 'api-test' && <ApiTest />}
       </main>

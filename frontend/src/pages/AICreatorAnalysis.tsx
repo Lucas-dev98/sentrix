@@ -1,14 +1,17 @@
 import React, { useState } from 'react';
 import { Header } from '../components/Header';
 import { LoadingSpinner, ErrorBoundary } from '../components/Loading';
-import { Zap, TrendingUp, AlertTriangle, CheckCircle, MessageCircle } from 'lucide-react';
-import { aiAnalysisService, AIAnalysisResult, CreatorMetrics, BrandProfile } from '../services/aiAnalysis';
+import { Zap, TrendingUp, AlertTriangle, CheckCircle, MessageCircle, Download, RefreshCw } from 'lucide-react';
+import type { AIAnalysisResult, CreatorMetrics, BrandProfile } from '../services/aiAnalysis';
+import { aiAnalysisService } from '../services/aiAnalysis';
 
 export const AICreatorAnalysis: React.FC = () => {
   const [analysis, setAnalysis] = useState<AIAnalysisResult | null>(null);
   const [loading, setLoading] = useState(false);
+  const [loadingReport, setLoadingReport] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [showForm, setShowForm] = useState(true);
+  const [report, setReport] = useState<string | null>(null);
 
   const [formData, setFormData] = useState({
     // Creator data
@@ -33,6 +36,7 @@ export const AICreatorAnalysis: React.FC = () => {
     e.preventDefault();
     setLoading(true);
     setError(null);
+    setReport(null);
 
     try {
       const creator: CreatorMetrics = {
@@ -65,6 +69,60 @@ export const AICreatorAnalysis: React.FC = () => {
     } finally {
       setLoading(false);
     }
+  };
+
+  const handleGenerateReport = async () => {
+    if (!analysis) return;
+    
+    setLoadingReport(true);
+    setError(null);
+
+    try {
+      const creator: CreatorMetrics = {
+        creator_username: formData.creator_username,
+        followers: Number(formData.followers),
+        engagement_rate: Number(formData.engagement_rate),
+        sentiment_score: Number(formData.sentiment_score),
+        sentiment_breakdown: {
+          positive: Number(formData.positive),
+          neutral: Number(formData.neutral),
+          negative: Number(formData.negative),
+        },
+        top_topics: formData.top_topics.split(',').map((t) => t.trim()),
+        posting_frequency: Number(formData.posting_frequency),
+      };
+
+      const brand: BrandProfile = {
+        brand_name: formData.brand_name,
+        industry: formData.industry,
+        target_audience: formData.target_audience,
+        brand_values: formData.brand_values.split(',').map((v) => v.trim()),
+      };
+
+      const response = await aiAnalysisService.generateReport(creator, brand, {
+        fit_score: analysis.fit_score,
+        recommendation: analysis.recommendation,
+      });
+      
+      setReport(response.data.report);
+    } catch (err) {
+      const errorMessage = err instanceof Error ? err.message : 'Erro ao gerar relatório';
+      setError(errorMessage);
+    } finally {
+      setLoadingReport(false);
+    }
+  };
+
+  const downloadReport = () => {
+    if (!report) return;
+    
+    const element = document.createElement('a');
+    const file = new Blob([report], { type: 'text/plain' });
+    element.href = URL.createObjectURL(file);
+    element.download = `analise_${analysis?.creator_username}_${new Date().toISOString().split('T')[0]}.txt`;
+    document.body.appendChild(element);
+    element.click();
+    document.body.removeChild(element);
   };
 
   const getRecommendationColor = (recommendation: string) => {
@@ -172,7 +230,7 @@ export const AICreatorAnalysis: React.FC = () => {
               {analysis.insights.slice(0, 3).map((insight, idx) => (
                 <div key={idx} className="text-sm">
                   <p className="font-semibold text-gray-800">{insight.title}</p>
-                  <p className="text-gray-600 text-xs">{insight.confidence * 100}% confiança</p>
+                  <p className="text-gray-600 text-xs">{(insight.confidence * 100).toFixed(0)}% confiança</p>
                 </div>
               ))}
             </div>
@@ -254,15 +312,55 @@ export const AICreatorAnalysis: React.FC = () => {
           </div>
         </div>
 
-        <button
-          onClick={() => {
-            setShowForm(true);
-            setAnalysis(null);
-          }}
-          className="w-full bg-purple-600 hover:bg-purple-700 text-white font-medium py-3 px-4 rounded-lg transition-colors"
-        >
-          ← Fazer Nova Análise
-        </button>
+        {/* Relatório */}
+        {report && (
+          <div className="bg-white rounded-lg shadow-md p-6">
+            <h3 className="font-bold text-lg text-gray-900 mb-4">📄 Relatório Completo</h3>
+            <div className="bg-gray-50 p-4 rounded-lg max-h-96 overflow-y-auto whitespace-pre-wrap font-mono text-sm text-gray-700">
+              {report}
+            </div>
+            <button
+              onClick={downloadReport}
+              className="mt-4 flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white font-medium py-2 px-4 rounded-lg transition-colors"
+            >
+              <Download className="w-5 h-5" />
+              Baixar Relatório
+            </button>
+          </div>
+        )}
+
+        {/* Botões de Ação */}
+        <div className="flex gap-3">
+          {!report && (
+            <button
+              onClick={handleGenerateReport}
+              disabled={loadingReport}
+              className="flex-1 flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 disabled:bg-gray-400 text-white font-medium py-3 px-4 rounded-lg transition-colors"
+            >
+              {loadingReport ? (
+                <>
+                  <RefreshCw className="w-5 h-5 animate-spin" />
+                  Gerando...
+                </>
+              ) : (
+                <>
+                  <Download className="w-5 h-5" />
+                  Gerar Relatório PDF
+                </>
+              )}
+            </button>
+          )}
+          <button
+            onClick={() => {
+              setShowForm(true);
+              setAnalysis(null);
+              setReport(null);
+            }}
+            className="flex-1 bg-purple-600 hover:bg-purple-700 text-white font-medium py-3 px-4 rounded-lg transition-colors"
+          >
+            ← Fazer Nova Análise
+          </button>
+        </div>
       </div>
     );
   }
@@ -274,12 +372,12 @@ export const AICreatorAnalysis: React.FC = () => {
         description="Análise inteligente de compatibilidade com IA"
       />
 
-      <div className="bg-white rounded-lg shadow-md p-8 max-w-2xl">
+      <div className="bg-white rounded-lg shadow-md p-8 max-w-4xl">
         <form onSubmit={handleAnalyze} className="space-y-6">
           {/* Dados do Criador */}
           <div>
             <h3 className="text-lg font-bold text-gray-900 mb-4">📊 Dados do Criador</h3>
-            <div className="space-y-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-1">Username</label>
                 <input
@@ -290,27 +388,25 @@ export const AICreatorAnalysis: React.FC = () => {
                 />
               </div>
 
-              <div className="grid grid-cols-2 gap-4">
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Seguidores</label>
-                  <input
-                    type="number"
-                    value={formData.followers}
-                    onChange={(e) => setFormData({ ...formData, followers: parseInt(e.target.value) })}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600"
-                  />
-                </div>
+              <div>
+                <label className="block text-sm font-medium text-gray-700 mb-1">Seguidores</label>
+                <input
+                  type="number"
+                  value={formData.followers}
+                  onChange={(e) => setFormData({ ...formData, followers: parseInt(e.target.value) })}
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600"
+                />
+              </div>
 
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">Engajamento (%)</label>
-                  <input
-                    type="number"
-                    step="0.1"
-                    value={formData.engagement_rate}
-                    onChange={(e) => setFormData({ ...formData, engagement_rate: parseFloat(e.target.value) })}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600"
-                  />
-                </div>
+              <div>
+                <label className="block text-sm font-medium text-gray-700 mb-1">Engajamento (%)</label>
+                <input
+                  type="number"
+                  step="0.1"
+                  value={formData.engagement_rate}
+                  onChange={(e) => setFormData({ ...formData, engagement_rate: parseFloat(e.target.value) })}
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600"
+                />
               </div>
 
               <div>
@@ -322,37 +418,42 @@ export const AICreatorAnalysis: React.FC = () => {
                   className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600"
                 />
               </div>
+            </div>
 
+            <div className="mt-4">
+              <label className="block text-sm font-medium text-gray-700 mb-2">Análise de Sentimento</label>
               <div className="grid grid-cols-3 gap-2">
                 <div>
-                  <label className="block text-xs font-medium text-gray-700 mb-1">Positivo</label>
+                  <label className="block text-xs font-medium text-gray-600 mb-1">Positivo (%)</label>
                   <input
                     type="number"
                     value={formData.positive}
                     onChange={(e) => setFormData({ ...formData, positive: parseInt(e.target.value) })}
-                    className="w-full px-2 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                    className="w-full px-2 py-2 border border-green-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-gray-700 mb-1">Neutro</label>
+                  <label className="block text-xs font-medium text-gray-600 mb-1">Neutro (%)</label>
                   <input
                     type="number"
                     value={formData.neutral}
                     onChange={(e) => setFormData({ ...formData, neutral: parseInt(e.target.value) })}
-                    className="w-full px-2 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500"
+                    className="w-full px-2 py-2 border border-yellow-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-gray-700 mb-1">Negativo</label>
+                  <label className="block text-xs font-medium text-gray-600 mb-1">Negativo (%)</label>
                   <input
                     type="number"
                     value={formData.negative}
                     onChange={(e) => setFormData({ ...formData, negative: parseInt(e.target.value) })}
-                    className="w-full px-2 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"
+                    className="w-full px-2 py-2 border border-red-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"
                   />
                 </div>
               </div>
+            </div>
 
+            <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-1">Tópicos (separados por vírgula)</label>
                 <input
@@ -364,7 +465,7 @@ export const AICreatorAnalysis: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">Frequência de Posts</label>
+                <label className="block text-sm font-medium text-gray-700 mb-1">Frequência de Posts (por semana)</label>
                 <input
                   type="number"
                   step="0.5"
@@ -377,9 +478,9 @@ export const AICreatorAnalysis: React.FC = () => {
           </div>
 
           {/* Dados da Marca */}
-          <div>
+          <div className="border-t pt-6">
             <h3 className="text-lg font-bold text-gray-900 mb-4">🏢 Dados da Marca</h3>
-            <div className="space-y-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-1">Nome da Marca</label>
                 <input
@@ -424,7 +525,7 @@ export const AICreatorAnalysis: React.FC = () => {
 
           <button
             type="submit"
-            className="w-full bg-gradient-to-r from-purple-600 to-cyan-500 hover:from-purple-700 hover:to-cyan-600 text-white font-bold py-3 px-4 rounded-lg transition-all"
+            className="w-full bg-gradient-to-r from-purple-600 to-cyan-500 hover:from-purple-700 hover:to-cyan-600 text-white font-bold py-3 px-4 rounded-lg transition-all text-lg"
           >
             🤖 Analisar com IA
           </button>

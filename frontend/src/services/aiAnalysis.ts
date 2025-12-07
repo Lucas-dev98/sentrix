@@ -46,20 +46,23 @@ export interface AIAnalysisResult {
 
 export const aiAnalysisService = {
   // Analisar um criador para uma marca
-  analyzeCreatorForBrand: (creator: CreatorMetrics, brand: BrandProfile) =>
-    apiService.post<AIAnalysisResult>('/api/ai/analyze-creator', {
+  analyzeCreatorForBrand: (creator: CreatorMetrics, brand: BrandProfile) => {
+    const payload = {
       creator,
       brand,
-    }),
+    };
+    console.log('Enviando análise:', payload);
+    return apiService.post<AIAnalysisResult>('/api/ai/analyze-creator', payload);
+  },
 
   // Analisar múltiplos criadores em batch
   batchAnalyzeCreators: (requests: Array<{ creator: CreatorMetrics; brand: BrandProfile }>) =>
     apiService.post<AIAnalysisResult[]>('/api/ai/batch-analyze', requests),
 
   // Gerar relatório detalhado
-  generateReport: (creator: CreatorMetrics, brand: BrandProfile) =>
-    apiService.post<{ report: string; fit_score: number; recommendation: string }>(
+  generateReport: (creator: CreatorMetrics, brand: BrandProfile, analysis_results: { fit_score: number; recommendation: string }) =>
+    apiService.post<{ report: string; fit_score: number; recommendation: string; creator_username: string }>(
       '/api/ai/generate-report',
-      { creator, brand }
+      { creator, brand, analysis_results }
     ),
 };

@@ -36,6 +36,12 @@ export const apiService = {
   getHealth: () => api.get('/health'),
   getStatus: () => api.get('/status'),
 
+  // Generic HTTP methods
+  get: <T = unknown>(url: string) => api.get<T>(url),
+  post: <T = unknown>(url: string, data?: unknown) => api.post<T>(url, data),
+  put: <T = unknown>(url: string, data?: unknown) => api.put<T>(url, data),
+  delete: <T = unknown>(url: string) => api.delete<T>(url),
+
   // Instagram Influencers
   getInfluencerData: (username: string) => 
     api.get(`/api/instagram/influencer/${username}/real-data`),

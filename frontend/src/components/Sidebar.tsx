@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Menu, Settings, LogOut, Bell, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 interface SidebarProps {
   activeMenu: string;
@@ -15,6 +15,12 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeMenu, setActiveMenu }) =
     { id: 'creators', icon: '👤', label: 'Criadores' },
     { id: 'recommendations', icon: '⭐', label: 'Recomendações' },
     { id: 'ai-analysis', icon: '🤖', label: 'Análise IA' },
+    { id: 'companies', icon: '🏢', label: 'Empresas' },
+    { id: 'monitoring', icon: '📈', label: 'Monitoramento' },
+    { id: 'discovery', icon: '🔍', label: 'Descoberta' },
+    { id: 'analyses', icon: '📋', label: 'Análises' },
+    { id: 'influencers', icon: '👥', label: 'Influenciadores' },
+    { id: 'statistics', icon: '📊', label: 'Estatísticas' },
     { id: 'settings', icon: '⚙️', label: 'Configurações' },
     { id: 'api-test', icon: '🧪', label: 'Teste API' },
   ];
@@ -79,18 +85,19 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeMenu, setActiveMenu }) =
                 activeMenu === item.id
                   ? 'bg-purple-500 text-white'
                   : 'text-purple-100 hover:bg-purple-500/50'
-            }`}
-          >
-            <span className="text-lg">{item.icon}</span>
-            <span>{item.label}</span>
-          </button>
-        ))}
-      </nav>
+              }`}
+            >
+              <span className="text-lg">{item.icon}</span>
+              <span>{item.label}</span>
+            </button>
+          ))}
+        </nav>
 
-      {/* Footer */}
-      <div className="absolute bottom-0 left-0 right-0 p-4 border-t border-purple-500 space-y-2">
-        <p className="text-xs text-purple-300">Último acesso: hoje, 09:24</p>
+        {/* Footer */}
+        <div className="absolute bottom-0 left-0 right-0 p-4 border-t border-purple-500 space-y-2">
+          <p className="text-xs text-purple-300">Último acesso: hoje, 09:24</p>
+        </div>
       </div>
-    </div>
+    </>
   );
 };

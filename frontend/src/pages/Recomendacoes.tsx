@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Header } from '../components/Header';
-import { ChevronDown, Star, Users } from 'lucide-react';
-import { LoadingSpinner, SkeletonGrid, ErrorBoundary } from '../components/Loading';
+import { SkeletonGrid, ErrorBoundary } from '../components/Loading';
 
 interface Recommendation {
   id: string;
@@ -18,13 +17,12 @@ interface Recommendation {
   tags: string[];
   metrics: {
     alcance: number;
-    sentimento: string;
+    sentimento: number;
     cpm: number;
   };
 }
 
 export const Recomendacoes: React.FC = () => {
-  const [selectedRecommendation, setSelectedRecommendation] = useState<Recommendation | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 

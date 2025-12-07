@@ -1,7 +1,7 @@
 import React from 'react';
 import { LogOut, User, Lock, Bell } from 'lucide-react';
 import { Header } from '../components/Header';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../hooks/useAuth';
 
 export const Configuracoes: React.FC = () => {
   const { logout, user } = useAuth();

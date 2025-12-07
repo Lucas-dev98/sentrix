@@ -1,4 +1,4 @@
-import { createContext, useContext, useState, useEffect } from 'react';
+import { createContext, useState } from 'react';
 
 interface AuthContextType {
   isAuthenticated: boolean;
@@ -10,22 +10,22 @@ interface AuthContextType {
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
+export { AuthContext };
 export function AuthProvider({ children }: { children: React.ReactNode }) {
-  const [isAuthenticated, setIsAuthenticated] = useState(false);
-  const [user, setUser] = useState<{ email: string } | null>(null);
-  const [token, setToken] = useState<string | null>(null);
-
-  // Check for stored token on component mount
-  useEffect(() => {
+  const [isAuthenticated, setIsAuthenticated] = useState(() => {
     const storedToken = localStorage.getItem('auth_token');
     const storedEmail = localStorage.getItem('user_email');
-    
-    if (storedToken && storedEmail) {
-      setToken(storedToken);
-      setUser({ email: storedEmail });
-      setIsAuthenticated(true);
-    }
-  }, []);
+    return !!(storedToken && storedEmail);
+  });
+
+  const [user, setUser] = useState<{ email: string } | null>(() => {
+    const storedEmail = localStorage.getItem('user_email');
+    return storedEmail ? { email: storedEmail } : null;
+  });
+
+  const [token, setToken] = useState<string | null>(() => {
+    return localStorage.getItem('auth_token');
+  });
 
   const login = (email: string, newToken: string) => {
     setToken(newToken);
@@ -48,12 +48,4 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       {children}
     </AuthContext.Provider>
   );
-}
-
-export function useAuth() {
-  const context = useContext(AuthContext);
-  if (context === undefined) {
-    throw new Error('useAuth must be used within AuthProvider');
-  }
-  return context;
 }

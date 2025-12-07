@@ -1,17 +1,17 @@
 import { useState, useCallback } from 'react';
 import { apiService } from '../services/api';
 
-interface UseApiOptions {
-  onSuccess?: (data: any) => void;
-  onError?: (error: any) => void;
+interface UseApiOptions<T = unknown> {
+  onSuccess?: (data: T) => void;
+  onError?: (error: Error) => void;
 }
 
-export function useApi(options: UseApiOptions = {}) {
+export function useApi<T = unknown>(options: UseApiOptions<T> = {}) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [data, setData] = useState<any>(null);
+  const [data, setData] = useState<T | null>(null);
 
-  const execute = useCallback(async (apiCall: Promise<any>) => {
+  const execute = useCallback(async (apiCall: Promise<{ data: T }>) => {
     setLoading(true);
     setError(null);
 
@@ -21,11 +21,12 @@ export function useApi(options: UseApiOptions = {}) {
       setData(result);
       options.onSuccess?.(result);
       return result;
-    } catch (err: any) {
-      const errorMessage = err.response?.data?.message || err.message || 'Erro desconhecido';
+    } catch (err) {
+      const error = err as Error;
+      const errorMessage = (error as { response?: { data?: { message?: string } } }).response?.data?.message || error.message || 'Erro desconhecido';
       setError(errorMessage);
-      options.onError?.(err);
-      throw err;
+      options.onError?.(error);
+      throw error;
     } finally {
       setLoading(false);
     }

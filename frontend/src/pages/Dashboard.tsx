@@ -2,9 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { Header } from '../components/Header';
 import { CampaignCard } from '../components/CampaignCard';
 import { CreatorCard } from '../components/CreatorCard';
-import { PieChart, Pie, Cell, ResponsiveContainer, Legend, Tooltip } from 'recharts';
-import { LoadingSpinner, SkeletonCard, SkeletonTable, SkeletonGrid, ErrorBoundary } from '../components/Loading';
-import { useSearchCreators } from '../hooks/useApi';
+import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip } from 'recharts';
+import { SkeletonCard, SkeletonTable, SkeletonGrid, ErrorBoundary } from '../components/Loading';
 
 interface Campaign {
   name: string;
@@ -231,7 +230,7 @@ export const Dashboard: React.FC = () => {
                 paddingAngle={2}
                 dataKey="value"
               >
-                {sentimentData.map((entry, index) => (
+                {sentimentData.map((_entry, index) => (
                   <Cell key={`cell-${index}`} fill={colors[index]} />
                 ))}
               </Pie>
