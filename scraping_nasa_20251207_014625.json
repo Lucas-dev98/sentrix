@@ -1,0 +1,22 @@
+{
+  "status": "success",
+  "username": "nasa",
+  "analysis_date": "2025-12-07T01:46:25.998026",
+  "profile": {
+    "name": null,
+    "bio": null,
+    "verified": false,
+    "profile_picture": null
+  },
+  "metrics": {
+    "followers": null,
+    "following": null,
+    "posts": null,
+    "engagement_type": "❓ Dados indisponíveis"
+  },
+  "scraping_info": {
+    "method": "web_scraping",
+    "source": "regex_fallback",
+    "timestamp": "2025-12-07T01:46:25.998037"
+  }
+}
