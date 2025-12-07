@@ -1,0 +1,76 @@
+import { useState, useCallback } from 'react';
+import { apiService } from '../services/api';
+
+interface UseApiOptions {
+  onSuccess?: (data: any) => void;
+  onError?: (error: any) => void;
+}
+
+export function useApi(options: UseApiOptions = {}) {
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [data, setData] = useState<any>(null);
+
+  const execute = useCallback(async (apiCall: Promise<any>) => {
+    setLoading(true);
+    setError(null);
+
+    try {
+      const response = await apiCall;
+      const result = response.data;
+      setData(result);
+      options.onSuccess?.(result);
+      return result;
+    } catch (err: any) {
+      const errorMessage = err.response?.data?.message || err.message || 'Erro desconhecido';
+      setError(errorMessage);
+      options.onError?.(err);
+      throw err;
+    } finally {
+      setLoading(false);
+    }
+  }, [options]);
+
+  return { loading, error, data, execute };
+}
+
+export function useScrapePostsComments(options: UseApiOptions = {}) {
+  const { loading, error, data, execute } = useApi(options);
+
+  const scrape = useCallback(
+    async (username: string, postsLimit = 5) => {
+      return execute(
+        apiService.scrapePostsComments({ username, posts_limit: postsLimit })
+      );
+    },
+    [execute]
+  );
+
+  return { loading, error, data, scrape };
+}
+
+export function useSearchCreators(options: UseApiOptions = {}) {
+  const { loading, error, data, execute } = useApi(options);
+
+  const search = useCallback(
+    async (usernames: string[]) => {
+      return execute(apiService.searchMultiple(usernames));
+    },
+    [execute]
+  );
+
+  return { loading, error, data, search };
+}
+
+export function useGetInfluencerData(options: UseApiOptions = {}) {
+  const { loading, error, data, execute } = useApi(options);
+
+  const getInfluencer = useCallback(
+    async (username: string) => {
+      return execute(apiService.getInfluencerData(username));
+    },
+    [execute]
+  );
+
+  return { loading, error, data, getInfluencer };
+}

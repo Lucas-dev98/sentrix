@@ -9,6 +9,28 @@ const api = axios.create({
   },
 });
 
+// Add auth token to requests if available
+api.interceptors.request.use((config) => {
+  const token = localStorage.getItem('auth_token');
+  if (token) {
+    config.headers.Authorization = `Bearer ${token}`;
+  }
+  return config;
+});
+
+// Handle auth errors
+api.interceptors.response.use(
+  (response) => response,
+  (error) => {
+    if (error.response?.status === 401) {
+      localStorage.removeItem('auth_token');
+      localStorage.removeItem('user_email');
+      window.location.href = '/';
+    }
+    return Promise.reject(error);
+  }
+);
+
 export const apiService = {
   // Health Check
   getHealth: () => api.get('/health'),
@@ -22,7 +44,7 @@ export const apiService = {
     api.post('/api/instagram/validate-token', { token }),
 
   // Posts & Comments Scraping
-  scrapePostsComments: (data: { account_url: string; max_posts?: number }) =>
+  scrapePostsComments: (data: { username: string; posts_limit?: number }) =>
     api.post('/api/instagram/scrape-posts-comments', data),
 
   // Sync operations

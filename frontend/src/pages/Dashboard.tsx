@@ -4,6 +4,7 @@ import { CampaignCard } from '../components/CampaignCard';
 import { CreatorCard } from '../components/CreatorCard';
 import { PieChart, Pie, Cell, ResponsiveContainer, Legend, Tooltip } from 'recharts';
 import { LoadingSpinner, SkeletonCard, SkeletonTable, SkeletonGrid, ErrorBoundary } from '../components/Loading';
+import { useSearchCreators } from '../hooks/useApi';
 
 interface Campaign {
   name: string;
@@ -25,6 +26,8 @@ interface Creator {
 export const Dashboard: React.FC = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  // Exemplo de hook para buscar dados de criadores da API
+  // const { loading: searchLoading, error: searchError, search } = useSearchCreators();
 
   // Simula carregamento de dados da API
   useEffect(() => {
@@ -33,6 +36,17 @@ export const Dashboard: React.FC = () => {
     }, 1200);
 
     return () => clearTimeout(timer);
+
+    // Para usar dados reais da API, descomente e ajuste:
+    // const fetchData = async () => {
+    //   try {
+    //     const result = await search(['avril.lavine', 'lucas.tech', 'chef.ana']);
+    //     console.log('Criadores encontrados:', result);
+    //   } catch (err) {
+    //     setError('Erro ao buscar criadores');
+    //   }
+    // };
+    // fetchData();
   }, []);
 
   if (error) {
