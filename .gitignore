@@ -10,7 +10,9 @@ __pycache__/
 .vscode/
 .idea/
 *.log
+logs/
 .cache/
+cache/
 dist/
 build/
 *.egg-info/
@@ -18,3 +20,6 @@ build/
 .coverage
 htmlcov/
 node_modules/
+*.json
+data/
+models_cache/
