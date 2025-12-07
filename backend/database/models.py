@@ -25,6 +25,15 @@ class Influencer(Base):
     bio = Column(Text, nullable=True)
     profile_pic_url = Column(String(500), nullable=True)
     
+    # Instagram Integration (FASE 1 Real Data)
+    instagram_id = Column(String(100), unique=True, nullable=True, index=True)
+    website = Column(String(500), nullable=True)
+    business_category = Column(String(100), nullable=True)
+    
+    # Sync tracking
+    last_synced = Column(DateTime, nullable=True)
+    sync_status = Column(String(20), default="pending")  # pending, syncing, success, failed
+    
     # Metadata
     created_at = Column(DateTime, default=datetime.utcnow)
     updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
@@ -70,7 +79,7 @@ class InfluencerAnalysis(Base):
     
     # Metadata
     processing_time_seconds = Column(Float, default=0.0)
-    data_source = Column(String(50))  # "instagram_real" ou "simulated"
+    data_source = Column(String(50), default="simulated")  # "instagram_real" ou "simulated"
     created_at = Column(DateTime, default=datetime.utcnow, index=True)
     updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
     
@@ -89,10 +98,15 @@ class Post(Base):
     influencer_id = Column(String, ForeignKey("influencers.id"), nullable=False, index=True)
     post_id = Column(String(255), nullable=False)
     caption = Column(Text, nullable=True)
-    likes = Column(Integer, default=0)
+    likes_count = Column(Integer, default=0)
     comments_count = Column(Integer, default=0)
-    media_type = Column(String(50))  # photo, video, carousel
-    posted_at = Column(DateTime, nullable=True)
+    views_count = Column(Integer, nullable=True)
+    media_type = Column(String(50))  # photo, video, carousel, reels
+    media_url = Column(String(500), nullable=True)
+    timestamp = Column(DateTime, nullable=True)
+    
+    # Instagram Integration
+    instagram_id = Column(String(100), unique=True, nullable=True, index=True)
     
     # Analysis
     sentiment_score = Column(Float, nullable=True)
@@ -121,8 +135,12 @@ class Comment(Base):
     comment_id = Column(String(255), nullable=False)
     text = Column(Text, nullable=False)
     author = Column(String(255), nullable=True)
-    likes = Column(Integer, default=0)
-    commented_at = Column(DateTime, nullable=True)
+    likes_count = Column(Integer, default=0)
+    timestamp = Column(DateTime, nullable=True)
+    
+    # Instagram Integration
+    instagram_id = Column(String(100), unique=True, nullable=True, index=True)
+    author_id = Column(String(100), nullable=True)
     
     # Analysis
     sentiment_score = Column(Float, nullable=True)
