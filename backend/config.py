@@ -46,6 +46,9 @@ class Settings(BaseSettings):
     RDF_NAMESPACE: str = os.getenv("RDF_NAMESPACE", "http://sentrix.ai/ontology/")
     RDF_FORMAT: str = "turtle"
     
+    # Google Gemini AI
+    GEMINI_API_KEY: Optional[str] = os.getenv("GEMINI_API_KEY")
+    
     # Security
     SECRET_KEY: str = os.getenv("SECRET_KEY", "your-secret-key-change-in-production")
     ALGORITHM: str = os.getenv("ALGORITHM", "HS256")
