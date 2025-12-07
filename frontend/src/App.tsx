@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import './index.css';
+import { useAuth } from './context/AuthContext';
 import { Sidebar } from './components/Sidebar';
+import Login from './pages/Login';
 import { Dashboard } from './pages/Dashboard';
 import { Criadores } from './pages/Criadores';
 import { Campanhas } from './pages/Campanhas';
@@ -8,7 +10,12 @@ import { Recomendacoes } from './pages/Recomendacoes';
 import { Configuracoes } from './pages/Configuracoes';
 
 function App() {
+  const { isAuthenticated, login } = useAuth();
   const [activeMenu, setActiveMenu] = useState('dashboard');
+
+  if (!isAuthenticated) {
+    return <Login onLoginSuccess={(token) => login(localStorage.getItem('user_email') || '', token)} />;
+  }
 
   return (
     <div className="flex">
