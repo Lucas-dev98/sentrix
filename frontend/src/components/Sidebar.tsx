@@ -14,6 +14,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeMenu, setActiveMenu }) =
     { id: 'campaigns', icon: '📢', label: 'Campanhas' },
     { id: 'creators', icon: '👤', label: 'Criadores' },
     { id: 'recommendations', icon: '⭐', label: 'Recomendações' },
+    { id: 'ai-analysis', icon: '🤖', label: 'Análise IA' },
     { id: 'settings', icon: '⚙️', label: 'Configurações' },
     { id: 'api-test', icon: '🧪', label: 'Teste API' },
   ];

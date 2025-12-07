@@ -9,6 +9,7 @@ import { Campanhas } from './pages/Campanhas';
 import { Recomendacoes } from './pages/Recomendacoes';
 import { Configuracoes } from './pages/Configuracoes';
 import { ApiTest } from './pages/ApiTest';
+import { AICreatorAnalysis } from './pages/AICreatorAnalysis';
 
 function App() {
   const { isAuthenticated, login } = useAuth();
@@ -27,6 +28,7 @@ function App() {
         {activeMenu === 'campaigns' && <Campanhas />}
         {activeMenu === 'creators' && <Criadores />}
         {activeMenu === 'recommendations' && <Recomendacoes />}
+        {activeMenu === 'ai-analysis' && <AICreatorAnalysis />}
         {activeMenu === 'settings' && <Configuracoes />}
         {activeMenu === 'api-test' && <ApiTest />}
       </main>
